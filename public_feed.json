@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T11:32:32.737Z",
+  "updatedAt": "2026-11-29T02:27:21.768Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://tribute-belfast-devoted-encoding.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-11-27T11:32:32.701Z",
+  "remoteTunnelUrl": "https://walking-creations-tract-lecture.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-11-29T02:27:21.743Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -5790,6 +5790,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_mwywjqfn_f80774",
+      "time": "2026-11-27T11:32:43.283Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mwyslccp_25bcca",
       "time": "2026-11-27T09:41:59.881Z",
       "operator": "定时任务 (17:30)",
@@ -5978,16 +5988,6 @@
       "status": "success",
       "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
       "errorReason": ""
-    },
-    {
-      "id": "log_mwvxvj6v_cc7970",
-      "time": "2026-11-25T09:46:34.855Z",
-      "operator": "1分钟实时同步守护",
-      "module": "飞书同步",
-      "action": "自动重试3次后仍失败",
-      "status": "error",
-      "detail": "样本「#fyp #聊天記錄 #搞笑 安吉爾9-3」已保留在待补推队列，零数据丢失",
-      "errorReason": "飞书API错误 [1254041]: TableIdNotFound"
     }
   ]
 }
