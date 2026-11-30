@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T04:12:39.646Z",
+  "updatedAt": "2026-11-30T05:42:08.723Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://milwaukee-standing-navy-trans.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-11-30T04:12:39.605Z",
+  "remoteTunnelUrl": "https://all-generic-mario-santa.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-11-30T05:42:08.684Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -5790,6 +5790,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_mx2r5nks_26cc46",
+      "time": "2026-11-30T04:12:53.021Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mx17ycog_ad4236",
       "time": "2026-11-29T02:27:33.424Z",
       "operator": "新媒体运营团队",
@@ -5977,16 +5987,6 @@
       "action": "远程启动/唤醒主电脑工作台与比特浏览器",
       "status": "warning",
       "detail": "已从远程拉起主电脑比特浏览器（客户端启动较慢，若刚弹出登录界面请在主电脑点一下登录后再抓）",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mwwwh5no_6b5d70",
-      "time": "2026-11-26T01:55:10.692Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
       "errorReason": ""
     }
   ]
