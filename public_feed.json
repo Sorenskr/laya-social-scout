@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T01:57:31.434Z",
+  "updatedAt": "2026-12-02T07:22:32.292Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://subsidiary-tion-images-sms.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-02T01:57:31.381Z",
+  "remoteTunnelUrl": "https://motel-cooper-issn-proved.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-02T07:22:32.250Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -5790,6 +5790,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_mx5h7i06_3df778",
+      "time": "2026-12-02T01:57:41.478Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mx4z5wpg_17ec76",
       "time": "2026-12-01T17:32:34.132Z",
       "operator": "新媒体运营团队",
@@ -5973,16 +5983,6 @@
       "id": "log_mwxd9y1v_f82de1",
       "time": "2026-11-26T09:45:27.715Z",
       "operator": "1分钟实时同步守护",
-      "module": "飞书同步",
-      "action": "批量写入飞书表格",
-      "status": "success",
-      "detail": "成功同步 1 条合格样本至飞书总表及分表",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mwxd9djq_fbc92a",
-      "time": "2026-11-26T09:45:01.142Z",
-      "operator": "边抓边实时同步飞书",
       "module": "飞书同步",
       "action": "批量写入飞书表格",
       "status": "success",
