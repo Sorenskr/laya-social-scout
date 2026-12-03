@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T02:07:40.673Z",
+  "updatedAt": "2026-12-03T02:08:46.905Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://respondents-cricket-spy-cameras.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-03T02:07:40.627Z",
+  "remoteTunnelUpdatedAt": "2026-12-03T02:08:46.887Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
