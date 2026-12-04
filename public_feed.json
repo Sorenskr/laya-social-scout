@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T16:52:19.951Z",
+  "updatedAt": "2026-12-04T02:07:32.922Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://dont-gods-rhythm-appropriate.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-03T16:52:19.899Z",
+  "remoteTunnelUrl": "https://writing-sufficient-stickers-asn.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-04T02:07:32.867Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -5790,6 +5790,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_mx7sm2pt_3582a3",
+      "time": "2026-12-03T16:52:29.634Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mx7d8i86_ffe3f5",
       "time": "2026-12-03T09:42:02.311Z",
       "operator": "定时任务 (17:30)",
@@ -5978,16 +5988,6 @@
       "status": "warning",
       "detail": "样本「想认识新的 WeChat 好友！ Xuan7-9」视觉接口报错，已切换本地0费用智能审片",
       "errorReason": "代理TLS请求超时"
-    },
-    {
-      "id": "log_mwxdczog_ddd5ac",
-      "time": "2026-11-26T09:47:49.792Z",
-      "operator": "边抓边实时同步飞书",
-      "module": "飞书同步",
-      "action": "批量写入飞书表格",
-      "status": "success",
-      "detail": "成功同步 1 条合格样本至飞书总表及分表",
-      "errorReason": ""
     }
   ]
 }
