@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T15:05:16.905Z",
+  "updatedAt": "2026-12-05T06:16:38.255Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://gadgets-sons-links-selections.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-04T15:05:16.877Z",
+  "remoteTunnelUrl": "https://athletics-verse-designated-meant.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-05T06:16:38.203Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -5790,6 +5790,26 @@
   },
   "recentLogs": [
     {
+      "id": "log_mx966hzq_31bd7e",
+      "time": "2026-12-04T16:00:03.734Z",
+      "operator": "每日0点自动归档",
+      "module": "飞书归档",
+      "action": "执行单日自动分表归档",
+      "status": "success",
+      "detail": "归档子表「日归档_2026-12-03」，归档样本数 0 条（本地归档快照已完成）",
+      "errorReason": ""
+    },
+    {
+      "id": "log_mx948a08_bb015b",
+      "time": "2026-12-04T15:05:27.466Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mx8wz99j_63e37c",
       "time": "2026-12-04T11:42:29.287Z",
       "operator": "新媒体运营团队",
@@ -5967,26 +5987,6 @@
       "action": "一键同步网页与最新视频封面到 GitHub",
       "status": "success",
       "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mwyb5w91_9a5dfd",
-      "time": "2026-11-27T01:34:05.701Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mwxdm33o_870401",
-      "time": "2026-11-26T09:54:54.132Z",
-      "operator": "边抓边实时同步飞书",
-      "module": "飞书同步",
-      "action": "批量写入飞书表格",
-      "status": "success",
-      "detail": "成功同步 1 条合格样本至飞书总表及分表",
       "errorReason": ""
     }
   ]
