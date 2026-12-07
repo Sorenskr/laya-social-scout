@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T02:37:32.458Z",
+  "updatedAt": "2026-12-07T02:38:34.063Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://stranger-federation-interpretation-wondering.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-07T02:37:32.410Z",
+  "remoteTunnelUpdatedAt": "2026-12-07T02:38:34.043Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
