@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T01:58:38.012Z",
+  "updatedAt": "2026-12-08T02:00:23.195Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://horizontal-developed-solve-rebate.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-08T01:58:37.959Z",
+  "remoteTunnelUpdatedAt": "2026-12-08T02:00:23.176Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
