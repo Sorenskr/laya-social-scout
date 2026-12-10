@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T07:23:06.858Z",
+  "updatedAt": "2026-12-10T07:23:56.001Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://copied-analyses-beneath-traffic.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-10T07:23:06.805Z",
+  "remoteTunnelUpdatedAt": "2026-12-10T07:23:55.984Z",
   "remotePinRequired": true,
   "crawlJob": {
     "id": "job_mxgsj86e_472b34",
