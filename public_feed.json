@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T12:20:10.405Z",
+  "updatedAt": "2026-12-11T12:21:58.877Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://variation-elections-tourist-terms.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-11T12:19:15.216Z",
+  "remoteTunnelUpdatedAt": "2026-12-11T12:21:37.648Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
