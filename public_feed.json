@@ -1,15 +1,163 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T12:25:24.597Z",
+  "updatedAt": "2026-12-12T00:12:04.768Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://variation-elections-tourist-terms.trycloudflare.com",
   "remoteTunnelUpdatedAt": "2026-12-11T12:25:11.456Z",
   "remotePinRequired": true,
   "crawlJob": {
+    "id": "job_mxjnex5f_593710",
     "running": false,
-    "currentStep": "空闲待命",
-    "liveLogs": []
+    "startedAt": "2026-12-12T00:00:11.868Z",
+    "finishedAt": "2026-12-12T00:12:04.687Z",
+    "mode": "fingerprint",
+    "browserChannelLabel": "🛡️ 指纹/防封浏览器通道",
+    "platforms": [
+      "instagram",
+      "facebook",
+      "x",
+      "threads",
+      "tiktok"
+    ],
+    "dateFrom": "",
+    "dateTo": "",
+    "dateRangeLabel": "不限发布日期",
+    "targetMax": 40,
+    "progressPct": 100,
+    "totalFetched": 0,
+    "fetchedCount": 0,
+    "qualifiedAdded": 0,
+    "qualifiedCount": 0,
+    "filteredTrash": 0,
+    "filteredCount": 0,
+    "feishuSyncedCount": 0,
+    "duplicatesMerged": 0,
+    "rateLimitRetries": 120,
+    "recentFoundSamples": [],
+    "currentStep": "本次抓取完成！留下 0 条好视频，踢掉 0 条废片",
+    "liveLogs": [
+      {
+        "time": "08:12:04",
+        "text": "🎉 抓取收工：共看 0 条，留下好视频 0 条，踢掉废片 0 条"
+      },
+      {
+        "time": "08:12:01",
+        "text": "🛡️ TikTok「Omi 配對」被限流，已换新IP改搜「Omi 配對」重试"
+      },
+      {
+        "time": "08:12:01",
+        "text": "🔍 正在去 TikTok 搜「Omi 配對」（防封静默窗口）"
+      },
+      {
+        "time": "08:11:58",
+        "text": "🛡️ TikTok「Omi 交友」被限流，已换新IP改搜「Omi 配對」重试"
+      },
+      {
+        "time": "08:11:58",
+        "text": "🔍 正在去 TikTok 搜「Omi 交友」（防封静默窗口）"
+      },
+      {
+        "time": "08:11:55",
+        "text": "🛡️ TikTok「Omi 奇葩」被限流，已换新IP改搜「Omi 交友」重试"
+      },
+      {
+        "time": "08:11:55",
+        "text": "🔍 正在去 TikTok 搜「Omi 奇葩」（防封静默窗口）"
+      },
+      {
+        "time": "08:11:42",
+        "text": "🛡️ TikTok「Omi 網友」被限流，已换新IP改搜「Omi 網友」重试"
+      },
+      {
+        "time": "08:11:42",
+        "text": "🔍 正在去 TikTok 搜「Omi 網友」（防封静默窗口）"
+      },
+      {
+        "time": "08:11:39",
+        "text": "🛡️ TikTok「Omi 奇葩」被限流，已换新IP改搜「Omi 網友」重试"
+      },
+      {
+        "time": "08:11:39",
+        "text": "🔍 正在去 TikTok 搜「Omi 奇葩」（防封静默窗口）"
+      },
+      {
+        "time": "08:11:36",
+        "text": "🛡️ TikTok「Omi 聊天紀錄」被限流，已换新IP改搜「Omi 奇葩」重试"
+      },
+      {
+        "time": "08:11:36",
+        "text": "🔍 正在去 TikTok 搜「Omi 聊天紀錄」（防封静默窗口）"
+      },
+      {
+        "time": "08:11:23",
+        "text": "🛡️ TikTok「Litmatch 交友」被限流，已换新IP改搜「Litmatch 交友」重试"
+      },
+      {
+        "time": "08:11:23",
+        "text": "🔍 正在去 TikTok 搜「Litmatch 交友」（防封静默窗口）"
+      },
+      {
+        "time": "08:11:20",
+        "text": "🛡️ TikTok「Litmatch chat」被限流，已换新IP改搜「Litmatch 交友」重试"
+      },
+      {
+        "time": "08:11:20",
+        "text": "🔍 正在去 TikTok 搜「Litmatch chat」（防封静默窗口）"
+      },
+      {
+        "time": "08:11:17",
+        "text": "🛡️ TikTok「Litmatch 聊天」被限流，已换新IP改搜「Litmatch chat」重试"
+      },
+      {
+        "time": "08:11:17",
+        "text": "🔍 正在去 TikTok 搜「Litmatch 聊天」（防封静默窗口）"
+      },
+      {
+        "time": "08:11:04",
+        "text": "🛡️ TikTok「Litmatch voice」被限流，已换新IP改搜「Litmatch voice」重试"
+      },
+      {
+        "time": "08:11:04",
+        "text": "🔍 正在去 TikTok 搜「Litmatch voice」（防封静默窗口）"
+      },
+      {
+        "time": "08:11:01",
+        "text": "🛡️ TikTok「Litmatch 聊天」被限流，已换新IP改搜「Litmatch voice」重试"
+      },
+      {
+        "time": "08:11:01",
+        "text": "🔍 正在去 TikTok 搜「Litmatch 聊天」（防封静默窗口）"
+      },
+      {
+        "time": "08:10:58",
+        "text": "🛡️ TikTok「Litmatch 語音」被限流，已换新IP改搜「Litmatch 聊天」重试"
+      },
+      {
+        "time": "08:10:58",
+        "text": "🔍 正在去 TikTok 搜「Litmatch 語音」（防封静默窗口）"
+      },
+      {
+        "time": "08:10:45",
+        "text": "🛡️ TikTok「Goodnight 語音房」被限流，已换新IP改搜「Goodnight 語音房」重试"
+      },
+      {
+        "time": "08:10:45",
+        "text": "🔍 正在去 TikTok 搜「Goodnight 語音房」（防封静默窗口）"
+      },
+      {
+        "time": "08:10:42",
+        "text": "🛡️ TikTok「Goodnight聊天」被限流，已换新IP改搜「Goodnight 語音房」重试"
+      },
+      {
+        "time": "08:10:42",
+        "text": "🔍 正在去 TikTok 搜「Goodnight聊天」（防封静默窗口）"
+      },
+      {
+        "time": "08:10:39",
+        "text": "🛡️ TikTok「Goodnight 語音」被限流，已换新IP改搜「Goodnight聊天」重试"
+      }
+    ]
   },
   "dashboard": {
     "periods": {
@@ -5786,6 +5934,46 @@
   },
   "recentLogs": [
     {
+      "id": "log_mxjnu768_1e3429",
+      "time": "2026-12-12T00:12:04.688Z",
+      "operator": "定时任务 (08:00)",
+      "module": "采集引擎",
+      "action": "执行社媒采集任务 (防封浏览器静默抓)",
+      "status": "warning",
+      "detail": "日期范围=不限发布日期，共抓取 0 条：合格入库 0 条，一票否决过滤废片 0 条，跨平台搬运合并 0 条，限流换IP重试 120 次",
+      "errorReason": ""
+    },
+    {
+      "id": "log_mxj69f9b_c4a78f",
+      "time": "2026-12-11T16:00:01.926Z",
+      "operator": "每日0点自动归档",
+      "module": "飞书归档",
+      "action": "执行单日自动分表归档",
+      "status": "success",
+      "detail": "归档子表「日归档_2026-12-10」，归档样本数 0 条（本地归档快照已完成）",
+      "errorReason": ""
+    },
+    {
+      "id": "log_mxiylvj5_8512ca",
+      "time": "2026-12-11T12:25:45.953Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
+      "id": "log_mxiyls1n_07ab15",
+      "time": "2026-12-11T12:25:41.435Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mxiyhq2w_bfd758",
       "time": "2026-12-11T12:22:32.265Z",
       "operator": "新媒体运营团队",
@@ -5943,46 +6131,6 @@
       "action": "执行单日自动分表归档",
       "status": "success",
       "detail": "归档子表「日归档_2026-12-07」，归档样本数 0 条（本地归档快照已完成）",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxen55r5_e7f4d3",
-      "time": "2026-12-08T11:53:45.570Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxeig07a_4717f0",
-      "time": "2026-12-08T09:42:13.510Z",
-      "operator": "定时任务 (17:30)",
-      "module": "采集引擎",
-      "action": "执行社媒采集任务 (防封浏览器静默抓)",
-      "status": "warning",
-      "detail": "日期范围=不限发布日期，共抓取 0 条：合格入库 0 条，一票否决过滤废片 0 条，跨平台搬运合并 0 条，限流换IP重试 120 次",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxe21zta_b50649",
-      "time": "2026-12-08T02:03:25.967Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxdgidt6_3f4bfe",
-      "time": "2026-12-07T16:00:19.052Z",
-      "operator": "每日0点自动归档",
-      "module": "飞书归档",
-      "action": "执行单日自动分表归档",
-      "status": "success",
-      "detail": "归档子表「日归档_2026-12-06」，归档样本数 0 条（本地归档快照已完成）",
       "errorReason": ""
     }
   ]
