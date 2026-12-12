@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T11:32:41.000Z",
+  "updatedAt": "2026-12-12T11:34:55.912Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://soccer-match-gcc-humans.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-12T11:32:40.992Z",
+  "remoteTunnelUrl": "https://came-town-fog-bikini.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-12T11:34:55.892Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -5790,6 +5790,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_mxkc5jti_ebec89",
+      "time": "2026-12-12T11:32:45.078Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mxk870wy_69cf6d",
       "time": "2026-12-12T09:41:55.426Z",
       "operator": "定时任务 (17:30)",
@@ -5977,16 +5987,6 @@
       "action": "执行单日自动分表归档",
       "status": "success",
       "detail": "归档子表「日归档_2026-12-08」，归档样本数 0 条（本地归档快照已完成）",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxg298nu_32849e",
-      "time": "2026-12-09T11:44:36.378Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
       "errorReason": ""
     }
   ]
