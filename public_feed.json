@@ -1,14 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T05:06:06.065Z",
+  "updatedAt": "2026-12-12T06:12:46.230Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://mileage-potentially-mobility-airports.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-12T05:05:42.986Z",
+  "remoteTunnelUrl": "https://professional-chicken-domains-argument.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-12T06:12:46.193Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
-    "currentStep": "空闲待命",
+    "fetchedCount": 0,
+    "qualifiedCount": 0,
+    "filteredCount": 0,
+    "feishuSyncedCount": 0,
+    "recentFoundSamples": [],
     "liveLogs": []
   },
   "dashboard": {
