@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T05:28:33.914Z",
+  "updatedAt": "2026-12-13T05:29:18.279Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://fan-quantum-thee-outputs.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-13T05:28:33.893Z",
+  "remoteTunnelUpdatedAt": "2026-12-13T05:29:18.264Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
