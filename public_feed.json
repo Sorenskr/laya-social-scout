@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T03:08:26.572Z",
+  "updatedAt": "2026-12-14T03:09:03.353Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://backing-focus-minolta-forestry.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-14T03:08:26.539Z",
+  "remoteTunnelUpdatedAt": "2026-12-14T03:09:03.323Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
