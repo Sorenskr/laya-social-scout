@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T03:09:03.353Z",
+  "updatedAt": "2026-12-14T07:22:51.579Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://backing-focus-minolta-forestry.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-14T03:09:03.323Z",
+  "remoteTunnelUrl": "https://actively-customs-drink-diagram.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-14T07:22:51.535Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -5790,6 +5790,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_mxmp1pqt_54b278",
+      "time": "2026-12-14T03:09:13.494Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mxm1bw9m_f60add",
       "time": "2026-12-13T16:05:17.722Z",
       "operator": "每周一自动归档",
@@ -5977,16 +5987,6 @@
       "action": "一键同步网页与最新视频封面到 GitHub",
       "status": "success",
       "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxhqty8g_72f1e8",
-      "time": "2026-12-10T16:00:19.616Z",
-      "operator": "每日0点自动归档",
-      "module": "飞书归档",
-      "action": "执行单日自动分表归档",
-      "status": "success",
-      "detail": "归档子表「日归档_2026-12-09」，归档样本数 0 条（本地归档快照已完成）",
       "errorReason": ""
     }
   ]
