@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T19:53:07.475Z",
+  "updatedAt": "2026-12-15T19:55:33.173Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://three-kerry-administrators-tenant.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-15T19:53:07.451Z",
+  "remoteTunnelUrl": "https://parker-epinions-hdtv-postcards.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-15T19:55:33.148Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -5790,6 +5790,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_mxp4crp4_6797af",
+      "time": "2026-12-15T19:53:15.832Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mxp4901e_7a5930",
       "time": "2026-12-15T19:50:20.018Z",
       "operator": "新媒体运营团队",
@@ -5977,16 +5987,6 @@
       "action": "一键同步网页与最新视频封面到 GitHub",
       "status": "success",
       "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxk870wy_69cf6d",
-      "time": "2026-12-12T09:41:55.426Z",
-      "operator": "定时任务 (17:30)",
-      "module": "采集引擎",
-      "action": "执行社媒采集任务 (防封浏览器静默抓)",
-      "status": "warning",
-      "detail": "日期范围=不限发布日期，共抓取 0 条：合格入库 0 条，一票否决过滤废片 0 条，跨平台搬运合并 0 条，限流换IP重试 120 次",
       "errorReason": ""
     }
   ]
