@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T19:55:33.173Z",
+  "updatedAt": "2026-12-15T19:58:25.912Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://parker-epinions-hdtv-postcards.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-15T19:55:33.148Z",
+  "remoteTunnelUrl": "https://threshold-hotels-civilian-marriage.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-15T19:58:25.885Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -5790,6 +5790,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_mxp4fxin_aae9f4",
+      "time": "2026-12-15T19:55:43.343Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mxp4crp4_6797af",
       "time": "2026-12-15T19:53:15.832Z",
       "operator": "新媒体运营团队",
@@ -5972,16 +5982,6 @@
     {
       "id": "log_mxkc8jrc_f056c9",
       "time": "2026-12-12T11:35:04.968Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxkc5jti_ebec89",
-      "time": "2026-12-12T11:32:45.078Z",
       "operator": "新媒体运营团队",
       "module": "GitHub同步",
       "action": "一键同步网页与最新视频封面到 GitHub",
