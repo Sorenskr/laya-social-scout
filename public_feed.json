@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T19:58:25.912Z",
+  "updatedAt": "2026-12-15T20:01:23.137Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://threshold-hotels-civilian-marriage.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-15T19:58:25.885Z",
+  "remoteTunnelUrl": "https://council-stands-incoming-namespace.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-15T20:01:23.118Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -5790,6 +5790,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_mxp4jmam_5d0ac3",
+      "time": "2026-12-15T19:58:35.422Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_mxp4fxin_aae9f4",
       "time": "2026-12-15T19:55:43.343Z",
       "operator": "新媒体运营团队",
@@ -5977,16 +5987,6 @@
       "action": "执行单日自动分表归档",
       "status": "success",
       "detail": "归档子表「日归档_2026-12-11」，归档样本数 0 条（本地归档快照已完成）",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxkc8jrc_f056c9",
-      "time": "2026-12-12T11:35:04.968Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
       "errorReason": ""
     }
   ]
