@@ -1,219 +1,26 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T09:48:43.246Z",
+  "updatedAt": "2026-12-26T02:32:51.088Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://defining-extended-informative-phrases.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-24T06:32:37.976Z",
+  "remoteTunnelUrl": "https://tsunami-portions-reflect-saving.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-26T02:32:51.048Z",
   "remotePinRequired": true,
   "crawlJob": {
-    "id": "job_my1d209m_481419",
     "running": false,
-    "startedAt": "2026-12-24T09:30:04.386Z",
-    "finishedAt": "2026-12-24T09:48:43.148Z",
-    "mode": "fingerprint",
-    "browserChannelLabel": "🛡️ 指纹/防封浏览器通道",
-    "platforms": [
-      "instagram",
-      "facebook",
-      "x",
-      "threads",
-      "tiktok"
-    ],
-    "dateFrom": "",
-    "dateTo": "",
-    "dateRangeLabel": "不限发布日期",
-    "targetMax": 40,
-    "progressPct": 100,
-    "totalFetched": 35,
-    "fetchedCount": 35,
-    "qualifiedAdded": 6,
-    "qualifiedCount": 6,
-    "filteredTrash": 26,
-    "filteredCount": 26,
-    "feishuSyncedCount": 2,
-    "duplicatesMerged": 3,
-    "rateLimitRetries": 30,
-    "recentFoundSamples": [
-      {
-        "id": "smp_my1dprsf_f95b0e",
-        "title": "很喜歡他啊⋯#流量 #文案 #聊天記錄 7iety4d ago",
-        "platform": "tiktok",
-        "coverUrl": "./covers/fp_ti_0c5acf9b.jpg",
-        "likes": 6378,
-        "qualityScore": 81
-      },
-      {
-        "id": "smp_my1dnjhr_8e9391",
-        "title": "8大全球最火交友APP 八卦糖2025-11-24",
-        "platform": "tiktok",
-        "coverUrl": "./covers/fp_ti_7576c995.jpg",
-        "likes": 8,
-        "qualityScore": 85
-      },
-      {
-        "id": "smp_my1dl2hl_2022a1",
-        "title": "交友軟體請問... 現在還有哪些交友軟體 能遇到真心想談戀愛的人 ...",
-        "platform": "threads",
-        "coverUrl": "./covers/fp_th_dcd13ef2.jpg",
-        "likes": 675,
-        "qualityScore": 92
-      },
-      {
-        "id": "smp_my1djo59_437ef4",
-        "title": "台灣交友 就想找一個可以輕鬆聊天的朋友 喜歡大叔類型 真誠交友",
-        "platform": "threads",
-        "coverUrl": "./covers/fp_th_51e7be6d.jpg",
-        "likes": 7,
-        "qualityScore": 85
-      },
-      {
-        "id": "smp_my1djduc_e2774f",
-        "title": "想找個真誠朋友 有可以交朋友嗎 純交友 不約跑",
-        "platform": "threads",
-        "coverUrl": "./covers/fp_th_50c68ef2.jpg",
-        "likes": 42,
-        "qualityScore": 90
-      },
-      {
-        "id": "smp_my1dj64x_48978e",
-        "title": "交友 #固定伴侶脆裡面都是年輕人？ 有沒有六七年紀生在裡面 民國60-80的脆友 出來打一下招呼",
-        "platform": "threads",
-        "coverUrl": "./covers/fp_th_7fbe0427.jpg",
-        "likes": 56,
-        "qualityScore": 82
-      }
-    ],
-    "currentStep": "本次抓取完成！留下 6 条好视频，踢掉 26 条废片",
-    "liveLogs": [
-      {
-        "time": "17:48:43",
-        "text": "🎉 抓取收工：共看 35 条，留下好视频 6 条，踢掉废片 26 条"
-      },
-      {
-        "time": "17:48:33",
-        "text": "✅ 留下好视频《很喜歡他啊⋯#流量 #文案 #聊天記》(81分 · 大封面已保存)"
-      },
-      {
-        "time": "17:48:32",
-        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 1 条内容（含视频/图文/文字）"
-      },
-      {
-        "time": "17:48:23",
-        "text": "⏳ 正在后台标签页拟人停顿 6 秒，等页面帖子和封面加载完…"
-      },
-      {
-        "time": "17:48:23",
-        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Goodnight 聊天紀錄」…"
-      },
-      {
-        "time": "17:48:23",
-        "text": "🔍 正在去 TikTok 搜「Goodnight 聊天紀錄」（防封静默窗口）"
-      },
-      {
-        "time": "17:48:13",
-        "text": "❌ 踢掉废片《来呀 互👀互👀#台湾 #台中》— 非男向/无关过滤"
-      },
-      {
-        "time": "17:48:01",
-        "text": "❌ 踢掉废片《大家快来加入群聊吧 ！🥳🎉 》— 硬广内容过滤"
-      },
-      {
-        "time": "17:47:54",
-        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 2 条内容（含视频/图文/文字）"
-      },
-      {
-        "time": "17:47:43",
-        "text": "⏳ 正在后台标签页拟人停顿 6 秒，等页面帖子和封面加载完…"
-      },
-      {
-        "time": "17:47:43",
-        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Laya交友」…"
-      },
-      {
-        "time": "17:47:42",
-        "text": "🔍 正在去 TikTok 搜「Laya交友」（防封静默窗口）"
-      },
-      {
-        "time": "17:47:32",
-        "text": "❌ 踢掉废片《I want my girl t》— 非男向/无关过滤"
-      },
-      {
-        "time": "17:47:24",
-        "text": "❌ 踢掉废片《#华人 #华人交友 #单身 丽雅》— 低质量分过滤"
-      },
-      {
-        "time": "17:47:04",
-        "text": "📤 刚刚抓到的好内容已实时写进今日飞书表格（累计 2 条）"
-      },
-      {
-        "time": "17:46:56",
-        "text": "❌ 踢掉废片《今晚，@thv 在好萊塢觀 @g》— 非男向/无关过滤"
-      },
-      {
-        "time": "17:46:49",
-        "text": "✅ 留下好视频《8大全球最火交友APP 八卦糖202》(85分 · 大封面已保存)"
-      },
-      {
-        "time": "17:46:33",
-        "text": "🔗 发现跨平台搬运同款视频，已自动合并省去重复占表：《就讓網戀奔現成功的我們#laya （》"
-      },
-      {
-        "time": "17:46:33",
-        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 5 条内容（含视频/图文/文字）"
-      },
-      {
-        "time": "17:46:20",
-        "text": "⏳ 正在后台标签页拟人停顿 4 秒，等页面帖子和封面加载完…"
-      },
-      {
-        "time": "17:46:20",
-        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Laya」…"
-      },
-      {
-        "time": "17:46:20",
-        "text": "🔍 正在去 TikTok 搜「Laya」（防封静默窗口）"
-      },
-      {
-        "time": "17:46:10",
-        "text": "❌ 踢掉废片《請女生注意這種訊息 騙你回覆 騙》— 非男向/无关过滤"
-      },
-      {
-        "time": "17:46:00",
-        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 1 条内容（含视频/图文/文字）"
-      },
-      {
-        "time": "17:45:52",
-        "text": "⏳ 正在后台标签页拟人停顿 4 秒，等页面帖子和封面加载完…"
-      },
-      {
-        "time": "17:45:52",
-        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 THREADS 搜「Litmatch 語音」…"
-      },
-      {
-        "time": "17:45:51",
-        "text": "🔍 正在去 Threads 搜「Litmatch 語音」（防封静默窗口）"
-      },
-      {
-        "time": "17:45:41",
-        "text": "⚠️ 在 Threads 搜「Goodnight 語音房」没抓到东西，正在换新IP改搜「Goodnight 語音 恋爱」…"
-      },
-      {
-        "time": "17:45:38",
-        "text": "🌐 Threads 正在通过公开检索通道补充搜「Goodnight 語音房」…"
-      },
-      {
-        "time": "17:45:38",
-        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 0 条内容（含视频/图文/文字）"
-      }
-    ]
+    "fetchedCount": 0,
+    "qualifiedCount": 0,
+    "filteredCount": 0,
+    "feishuSyncedCount": 0,
+    "recentFoundSamples": [],
+    "liveLogs": []
   },
   "dashboard": {
     "periods": {
       "day": {
-        "total": 30,
-        "qualified": 6,
-        "filtered": 24
+        "total": 0,
+        "qualified": 0,
+        "filtered": 0
       },
       "week": {
         "total": 30,
@@ -341,15 +148,14 @@
       "mediaFingerprint": "",
       "favorited": false,
       "markedUsed": false,
-      "feishuSynced": false,
-      "feishuSyncedAt": "",
+      "feishuSynced": true,
+      "feishuSyncedAt": "2026-12-24T09:48:47.433Z",
       "customValues": {
         "hookStyle": "甜妹反差主动"
       },
       "feishuCoverTokens": {
         "QeUGb7sJ1aT9CesSsP0cY8s8n3c": "GVubb9Ce3o18Zlxz0OFcxnUUnMf"
-      },
-      "_feishuCoverToken": "GVubb9Ce3o18Zlxz0OFcxnUUnMf"
+      }
     },
     {
       "id": "smp_my1dnjhr_8e9391",
@@ -7180,6 +6986,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_my1dq2tl_a2ef92",
+      "time": "2026-12-24T09:48:47.433Z",
+      "operator": "边抓边实时同步飞书",
+      "module": "飞书同步",
+      "action": "批量写入飞书表格",
+      "status": "success",
+      "detail": "成功同步 1 条合格样本至飞书总表及分表",
+      "errorReason": ""
+    },
+    {
       "id": "log_my1dpzil_1159fd",
       "time": "2026-12-24T09:48:43.149Z",
       "operator": "定时任务 (17:30)",
@@ -7363,16 +7179,6 @@
       "id": "log_mxpxyufj_f0e879",
       "time": "2026-12-16T09:42:14.671Z",
       "operator": "定时任务 (17:30)",
-      "module": "采集引擎",
-      "action": "执行社媒采集任务 (防封浏览器静默抓)",
-      "status": "warning",
-      "detail": "日期范围=不限发布日期，共抓取 0 条：合格入库 0 条，一票否决过滤废片 0 条，跨平台搬运合并 0 条，限流换IP重试 120 次",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxpdlhb1_39c4e1",
-      "time": "2026-12-16T00:11:58.813Z",
-      "operator": "定时任务 (08:00)",
       "module": "采集引擎",
       "action": "执行社媒采集任务 (防封浏览器静默抓)",
       "status": "warning",
