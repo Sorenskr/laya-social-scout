@@ -1,41 +1,234 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T07:36:38.399Z",
+  "updatedAt": "2026-12-28T09:44:54.895Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://streaming-revisions-drivers-engineering.trycloudflare.com",
   "remoteTunnelUpdatedAt": "2026-12-28T07:36:38.329Z",
   "remotePinRequired": true,
   "crawlJob": {
+    "id": "job_my72tu1v_d8db40",
     "running": false,
-    "fetchedCount": 0,
-    "qualifiedCount": 0,
-    "filteredCount": 0,
-    "feishuSyncedCount": 0,
-    "recentFoundSamples": [],
-    "liveLogs": []
+    "startedAt": "2026-12-28T09:30:23.980Z",
+    "finishedAt": "2026-12-28T09:44:54.798Z",
+    "mode": "fingerprint",
+    "browserChannelLabel": "🛡️ 指纹/防封浏览器通道",
+    "platforms": [
+      "instagram",
+      "facebook",
+      "x",
+      "threads",
+      "tiktok"
+    ],
+    "dateFrom": "",
+    "dateTo": "",
+    "dateRangeLabel": "不限发布日期",
+    "targetMax": 40,
+    "progressPct": 100,
+    "totalFetched": 40,
+    "fetchedCount": 40,
+    "qualifiedAdded": 7,
+    "qualifiedCount": 7,
+    "filteredTrash": 31,
+    "filteredCount": 31,
+    "feishuSyncedCount": 5,
+    "duplicatesMerged": 2,
+    "rateLimitRetries": 14,
+    "recentFoundSamples": [
+      {
+        "id": "smp_my73chzh_7e3190",
+        "title": "欸我最近真的交了好多朋友😎 高雄 阿拉蕾2022-11-14",
+        "platform": "tiktok",
+        "coverUrl": "./covers/fp_ti_f2f681cc.jpg",
+        "likes": 4969,
+        "qualityScore": 86
+      },
+      {
+        "id": "smp_my7368hi_d1fa74",
+        "title": "#美国🇺🇸 #华人 #华人 #交友 #提到了你 西西在美国🇺🇸7-19",
+        "platform": "tiktok",
+        "coverUrl": "./covers/fp_ti_95acee95.jpg",
+        "likes": 488,
+        "qualityScore": 83
+      },
+      {
+        "id": "smp_my7345si_90efa4",
+        "title": "只想單純交友 有人願意和我打招呼認識一下嗎？",
+        "platform": "threads",
+        "coverUrl": "./covers/fp_th_ce96d782.jpg",
+        "likes": 15,
+        "qualityScore": 85
+      },
+      {
+        "id": "smp_my733v3w_06b35b",
+        "title": "台灣交友 好想找個人一起吃飯，聊天看電影 找了好久沒找不到 最後再試一次",
+        "platform": "threads",
+        "coverUrl": "./covers/fp_th_6486512a.jpg",
+        "likes": 54,
+        "qualityScore": 85
+      },
+      {
+        "id": "smp_my733lad_ceb30d",
+        "title": "我也不想單身了啦 但怎麼遇到的都是交友圈很亂的男人😮‍💨",
+        "platform": "threads",
+        "coverUrl": "./covers/fp_th_f95df0d7.jpg",
+        "likes": 42,
+        "qualityScore": 87
+      },
+      {
+        "id": "smp_my733acm_99dc82",
+        "title": "兔子🐇新手coser 目標一千粉💦 cn 兔子 （也可以叫我兔兔） 粉絲名 #兔耳朵 可以在主頁標我或標粉絲名🫶🏻 c齡2025 8.8 台中人 聊天基本會秒回488 ",
+        "platform": "threads",
+        "coverUrl": "./covers/fp_th_1f4af3a0.jpg",
+        "likes": 488,
+        "qualityScore": 81
+      }
+    ],
+    "currentStep": "本次抓取完成！留下 7 条好视频，踢掉 31 条废片",
+    "liveLogs": [
+      {
+        "time": "17:44:54",
+        "text": "🎉 抓取收工：共看 40 条，留下好视频 7 条，踢掉废片 31 条"
+      },
+      {
+        "time": "17:44:54",
+        "text": "✅ 留下好视频《欸我最近真的交了好多朋友😎 高雄 》(86分 · 大封面已保存)"
+      },
+      {
+        "time": "17:44:38",
+        "text": "🔄 「Litmatch 聊天」遇到拦截，已自动换新IP改搜「Litmatch 交友」成功！"
+      },
+      {
+        "time": "17:44:38",
+        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 1 条内容（含视频/图文/文字）"
+      },
+      {
+        "time": "17:44:26",
+        "text": "⏳ 正在后台标签页拟人停顿 4 秒，等页面帖子和封面加载完…"
+      },
+      {
+        "time": "17:44:26",
+        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Litmatch 交友」…"
+      },
+      {
+        "time": "17:44:26",
+        "text": "🔍 正在去 TikTok 搜「Litmatch 交友」（防封静默窗口）"
+      },
+      {
+        "time": "17:44:26",
+        "text": "⚠️ 在 TikTok 搜「Litmatch chat」没抓到东西，正在换新IP改搜「Litmatch 交友」…"
+      },
+      {
+        "time": "17:44:23",
+        "text": "🌐 TikTok 正在通过公开检索通道补充搜「Litmatch chat」…"
+      },
+      {
+        "time": "17:44:22",
+        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 0 条内容（含视频/图文/文字）"
+      },
+      {
+        "time": "17:44:14",
+        "text": "⏳ 正在后台标签页拟人停顿 4 秒，等页面帖子和封面加载完…"
+      },
+      {
+        "time": "17:44:13",
+        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Litmatch chat」…"
+      },
+      {
+        "time": "17:44:13",
+        "text": "🔍 正在去 TikTok 搜「Litmatch chat」（防封静默窗口）"
+      },
+      {
+        "time": "17:44:13",
+        "text": "⚠️ 在 TikTok 搜「Litmatch 聊天」没抓到东西，正在换新IP改搜「Litmatch chat」…"
+      },
+      {
+        "time": "17:44:09",
+        "text": "🌐 TikTok 正在通过公开检索通道补充搜「Litmatch 聊天」…"
+      },
+      {
+        "time": "17:44:09",
+        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 0 条内容（含视频/图文/文字）"
+      },
+      {
+        "time": "17:44:00",
+        "text": "⏳ 正在后台标签页拟人停顿 4 秒，等页面帖子和封面加载完…"
+      },
+      {
+        "time": "17:44:00",
+        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Litmatch 聊天」…"
+      },
+      {
+        "time": "17:43:59",
+        "text": "🔍 正在去 TikTok 搜「Litmatch 聊天」（防封静默窗口）"
+      },
+      {
+        "time": "17:43:49",
+        "text": "⚠️ 在 TikTok 搜「Litmatch voice」没抓到东西，正在换新IP改搜「Litmatch 語音 恋爱」…"
+      },
+      {
+        "time": "17:43:43",
+        "text": "🌐 TikTok 正在通过公开检索通道补充搜「Litmatch voice」…"
+      },
+      {
+        "time": "17:43:43",
+        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 0 条内容（含视频/图文/文字）"
+      },
+      {
+        "time": "17:43:33",
+        "text": "⏳ 正在后台标签页拟人停顿 5 秒，等页面帖子和封面加载完…"
+      },
+      {
+        "time": "17:43:32",
+        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Litmatch voice」…"
+      },
+      {
+        "time": "17:43:32",
+        "text": "🔍 正在去 TikTok 搜「Litmatch voice」（防封静默窗口）"
+      },
+      {
+        "time": "17:43:32",
+        "text": "⚠️ 在 TikTok 搜「Litmatch 聊天」没抓到东西，正在换新IP改搜「Litmatch voice」…"
+      },
+      {
+        "time": "17:43:29",
+        "text": "🌐 TikTok 正在通过公开检索通道补充搜「Litmatch 聊天」…"
+      },
+      {
+        "time": "17:43:29",
+        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 0 条内容（含视频/图文/文字）"
+      },
+      {
+        "time": "17:43:18",
+        "text": "⏳ 正在后台标签页拟人停顿 5 秒，等页面帖子和封面加载完…"
+      },
+      {
+        "time": "17:43:18",
+        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Litmatch 聊天」…"
+      }
+    ]
   },
   "dashboard": {
     "periods": {
       "day": {
-        "total": 0,
-        "qualified": 0,
-        "filtered": 0
+        "total": 22,
+        "qualified": 7,
+        "filtered": 15
       },
       "week": {
-        "total": 0,
-        "qualified": 0,
-        "filtered": 0
+        "total": 22,
+        "qualified": 7,
+        "filtered": 15
       },
       "month": {
-        "total": 30,
-        "qualified": 6,
-        "filtered": 24
+        "total": 52,
+        "qualified": 13,
+        "filtered": 39
       },
       "allTime": {
-        "total": 126,
-        "qualified": 75,
-        "filtered": 51
+        "total": 148,
+        "qualified": 82,
+        "filtered": 66
       }
     },
     "platformBreakdown": [
@@ -44,9 +237,9 @@
         "name": "Instagram",
         "shortName": "IG",
         "color": "#E1306C",
-        "count": 20,
-        "ratioPct": 27,
-        "viralCount": 14
+        "count": 21,
+        "ratioPct": 26,
+        "viralCount": 15
       },
       {
         "id": "facebook",
@@ -63,7 +256,7 @@
         "shortName": "X",
         "color": "#111827",
         "count": 10,
-        "ratioPct": 13,
+        "ratioPct": 12,
         "viralCount": 0
       },
       {
@@ -71,8 +264,8 @@
         "name": "Threads",
         "shortName": "Threads",
         "color": "#000000",
-        "count": 40,
-        "ratioPct": 53,
+        "count": 44,
+        "ratioPct": 54,
         "viralCount": 4
       },
       {
@@ -80,14 +273,493 @@
         "name": "TikTok",
         "shortName": "TikTok",
         "color": "#ff0050",
-        "count": 5,
-        "ratioPct": 7,
+        "count": 7,
+        "ratioPct": 9,
         "viralCount": 0
       }
     ],
-    "totalViralCount": 18
+    "totalViralCount": 19
   },
   "samples": [
+    {
+      "id": "smp_my73chzh_7e3190",
+      "platform": "tiktok",
+      "mediaType": "video",
+      "mergedPlatforms": [
+        "tiktok"
+      ],
+      "alternateUrls": [],
+      "duplicateCount": 1,
+      "title": "欸我最近真的交了好多朋友😎 高雄 阿拉蕾2022-11-14",
+      "fullText": "欸我最近真的交了好多朋友😎 高雄 阿拉蕾2022-11-14",
+      "videoUrl": "https://www.tiktok.com/@syt_1015/video/7165764421204086042",
+      "coverUrl": "./covers/fp_ti_f2f681cc.jpg",
+      "publishedAt": "2026-12-28T09:44:38.182Z",
+      "collectedAt": "2026-12-28T09:44:54.797Z",
+      "durationSec": 16,
+      "bgm": "浏览器真实音频",
+      "plays": 109318,
+      "likes": 4969,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 1242,
+      "topComments": [],
+      "authorHandle": "syt_1015",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "categoryGroup": "competitor",
+      "exposedBrands": [],
+      "contentType": "聊天录屏类",
+      "replicableTemplateType": "",
+      "infiniteReplicable": false,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "implantDifficulty": 2,
+      "qualityScore": 86,
+      "dimensions": {
+        "engagement": 17,
+        "maleFit": 21,
+        "replicability": 18,
+        "implantNaturalness": 17,
+        "completeness": 13
+      },
+      "implantGuide": {
+        "exactTiming": "第 05 秒（从交友匹配列表滑入与高雄妹子的1v1语音通话/聊天窗口时）",
+        "visualHook": "聊天界面顶部状态栏轻度露出『Laya · 语音匹配成功』或连麦挂断浮窗，不出现直白应用商店图标",
+        "copyScript": "正文改成：『本来睡前随便开Laya语音连麦打发时间，结果最近真的认识了好多可爱甜妹，高雄这个声音真的直接把我融化…😎』",
+        "commentSeedScript": "置顶热评小号A问：『这到底是哪个交友软体啊？为什么我匹配到的都是冷淡怪😂』；小号B回复：『看气泡界面是Laya，晚上同城语音专区全是真人软妹，主动破冰超好聊』"
+      },
+      "replicationSteps": [
+        "第一步（底版制作）：利用交友聊天录屏工具还原从交友列表划到高颜值妹子资料卡（如高雄/台南甜妹）的浏览过程，前2秒用文案『最近交了好多声音超甜的朋友』快速留住男性划屏用户；",
+        "第二步（植入卡点）：在第5秒点开对话界面展示妹子主动发来的撒娇语音条或暖心问候，右上方自然保留Laya语音浮窗或聊天底纹；",
+        "第三步（节奏包装）：搭配轻快轻松的流行BGM，视频总长严格控制在14~16秒内，凸显高回复率与情绪价值；",
+        "第四步（评论区承接）：视频发布后5分钟内布设2组矩阵小号，以『求软件名/是不是真人』展开问答，顺理成章承接转化至Laya。"
+      ],
+      "auditEngine": "gemini:gemini-3.8-flash",
+      "contentHash": "588df780c76b4c11",
+      "mediaFingerprint": "",
+      "favorited": false,
+      "markedUsed": false,
+      "feishuSynced": false,
+      "feishuSyncedAt": "",
+      "customValues": {
+        "hookStyle": "同城甜妹主动交友"
+      }
+    },
+    {
+      "id": "smp_my7368hi_d1fa74",
+      "platform": "tiktok",
+      "mediaType": "video",
+      "mergedPlatforms": [
+        "tiktok"
+      ],
+      "alternateUrls": [],
+      "duplicateCount": 1,
+      "title": "#美国🇺🇸 #华人 #华人 #交友 #提到了你 西西在美国🇺🇸7-19",
+      "fullText": "#美国🇺🇸 #华人 #华人 #交友 #提到了你 西西在美国🇺🇸7-19",
+      "videoUrl": "https://www.tiktok.com/@user489174561382/video/7664421385518828818",
+      "coverUrl": "./covers/fp_ti_95acee95.jpg",
+      "publishedAt": "2026-12-28T09:39:24.619Z",
+      "collectedAt": "2026-12-28T09:40:02.550Z",
+      "durationSec": 16,
+      "bgm": "浏览器真实音频",
+      "plays": 10248,
+      "likes": 488,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 122,
+      "topComments": [],
+      "authorHandle": "user489174561382",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "categoryGroup": "generic",
+      "exposedBrands": [],
+      "contentType": "素材混剪类",
+      "replicableTemplateType": "",
+      "infiniteReplicable": false,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "implantDifficulty": 2,
+      "qualityScore": 83,
+      "dimensions": {
+        "engagement": 14,
+        "maleFit": 21,
+        "replicability": 18,
+        "implantNaturalness": 17,
+        "completeness": 13
+      },
+      "implantGuide": {
+        "exactTiming": "第 06 秒（画面文案表达海外圈子窄、深夜孤独需要交友的情绪转折点）",
+        "visualHook": "画面切换至手机端轻度露出 Laya 深夜 1v1 语音匹配界面，显示『匹配到同城华人小姐姐 · 通话已持续 38 分钟』",
+        "copyScript": "正文改写为：『在美国圈子太小又社恐？其实不用硬去蹭局，现在留学生和海外华人晚上都在 Laya 连麦，深夜秒匹配，小姐姐声音软还主动找话题…』",
+        "commentSeedScript": "小号A提问：『人在加州，真心求问这到底是什么软件？太需要找人聊聊天了』；小号B回复：『看界面是 Laya，晚上同城语音连麦匹配率特别高，全是华人妹子』"
+      },
+      "replicationSteps": [
+        "第一步（底版制作）：采集海外城市夜景、车流或空房间等深夜孤独感空镜素材（15秒左右），前 2 秒打出大字标题『在海外圈子太小，晚上想找人说话有多难？』精准抓住海外单身男性痛点；",
+        "第二步（植入卡点）：在第 6 秒画面切入手机界面，展示 Laya 语音通话与高回复率聊天界面，弱化硬广感；",
+        "第三步（节奏包装）：搭配舒缓且具微醺氛围的真实环境原声或轻 R&B 伴奏，全片控制在 15-18 秒保证完播率；",
+        "第四步（评论区承接）：视频发布后使用 2 个海外 IP 账号在评论区演练提问与解答，自然提及『Laya』引导男性用户主动搜索转化。"
+      ],
+      "auditEngine": "gemini:gemini-3.8-flash",
+      "contentHash": "fbaf03823aabd55a",
+      "mediaFingerprint": "",
+      "favorited": false,
+      "markedUsed": false,
+      "feishuSynced": true,
+      "feishuSyncedAt": "2026-12-28T09:40:18.212Z",
+      "customValues": {
+        "hookStyle": "海外同城破冰"
+      },
+      "feishuCoverTokens": {
+        "QeUGb7sJ1aT9CesSsP0cY8s8n3c": "MpBjbbXepozor1xVWOlcAXW9n3e"
+      }
+    },
+    {
+      "id": "smp_my7345si_90efa4",
+      "platform": "threads",
+      "mediaType": "image",
+      "mergedPlatforms": [
+        "threads"
+      ],
+      "alternateUrls": [],
+      "duplicateCount": 1,
+      "title": "只想單純交友 有人願意和我打招呼認識一下嗎？",
+      "fullText": "只想單純交友 有人願意和我打招呼認識一下嗎？",
+      "videoUrl": "https://www.threads.com/@scagccsc/post/Dhe761sGREw",
+      "coverUrl": "./covers/fp_th_ce96d782.jpg",
+      "publishedAt": "2026-12-28T07:11:30.000Z",
+      "collectedAt": "2026-12-28T09:38:25.746Z",
+      "durationSec": 0,
+      "bgm": "图文热帖（无音频）",
+      "plays": 1146,
+      "likes": 15,
+      "comments": 18,
+      "shares": 0,
+      "bookmarks": 4,
+      "topComments": [],
+      "authorHandle": "scagccsc",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "categoryGroup": "generic",
+      "exposedBrands": [],
+      "contentType": "图文聊天/配图类",
+      "replicableTemplateType": "",
+      "infiniteReplicable": false,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "implantDifficulty": 1,
+      "qualityScore": 85,
+      "dimensions": {
+        "engagement": 14,
+        "maleFit": 22,
+        "replicability": 20,
+        "implantNaturalness": 17,
+        "completeness": 12
+      },
+      "implantGuide": {
+        "exactTiming": "正文首段反问句后，紧接第二句引出深夜连麦场景（图文配图正中文字标签）",
+        "visualHook": "配图使用深夜昏暗床头灯或耳机氛围感空镜（无真人露脸），图上压字：『只想單純語音交友，今晚有人願意連麥打招呼嗎？』",
+        "copyScript": "正文改写：『一個人住真的太安靜了，只想單純交友，有人願意和我打招呼認識一下嗎？今晚睡不著，在 Laya 開了語音房掛著等個聲音溫柔的小哥哥聊聊天…』",
+        "commentSeedScript": "小号A评论引导：『求認識！請問平常都在哪裡出沒？』；作者小号B置顶回复：『今晚都在 Laya 語音房掛著聽歌，搜我同名 ID 就能直接敲我語音破冰啦～』"
+      },
+      "replicationSteps": [
+        "第一步（底版制作）：拍摄一张低照度深夜被窝/耳机/奶茶桌面的氛围感空镜图（绝对禁止真人全脸），将原帖高互动直球文案作为主标题压在图中央；",
+        "第二步（植入卡点）：在配文第 2 句自然带出『深夜寂寞想找人 1v1 连麦听声音』的痛点，引出 Laya 语音破冰场景；",
+        "第三步（节奏包装）：发布于 Threads / IG 等以图文见长的平台，发布时间锁定在晚上 22:30 至凌晨 1:30 男性情感空虚高峰期；",
+        "第四步（评论区承接）：发布后 5 分钟内用矩阵小号假扮路人男提问『求认识/怎么连麦』，号主自然指路到 Laya 完成低成本流量截流转化。"
+      ],
+      "auditEngine": "gemini:gemini-3.8-flash",
+      "contentHash": "a6dad8e42086b434",
+      "mediaFingerprint": "",
+      "favorited": false,
+      "markedUsed": false,
+      "feishuSynced": true,
+      "feishuSyncedAt": "2026-12-28T09:39:06.858Z",
+      "customValues": {
+        "hookStyle": "深夜寂寞求撩"
+      },
+      "feishuCoverTokens": {
+        "QeUGb7sJ1aT9CesSsP0cY8s8n3c": "ZdPobfVqUo3VWGxkCKvcPW5gnRc"
+      }
+    },
+    {
+      "id": "smp_my733v3w_06b35b",
+      "platform": "threads",
+      "mediaType": "image",
+      "mergedPlatforms": [
+        "threads"
+      ],
+      "alternateUrls": [],
+      "duplicateCount": 1,
+      "title": "台灣交友 好想找個人一起吃飯，聊天看電影 找了好久沒找不到 最後再試一次",
+      "fullText": "台灣交友 好想找個人一起吃飯，聊天看電影 找了好久沒找不到 最後再試一次",
+      "videoUrl": "https://www.threads.com/@viviancho983/post/Dhec9zwCA3U",
+      "coverUrl": "./covers/fp_th_6486512a.jpg",
+      "publishedAt": "2026-12-28T02:41:01.000Z",
+      "collectedAt": "2026-12-28T09:38:11.900Z",
+      "durationSec": 0,
+      "bgm": "图文热帖（无音频）",
+      "plays": 2082,
+      "likes": 54,
+      "comments": 20,
+      "shares": 0,
+      "bookmarks": 14,
+      "topComments": [],
+      "authorHandle": "viviancho983",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "categoryGroup": "generic",
+      "exposedBrands": [],
+      "contentType": "图文聊天/配图类",
+      "replicableTemplateType": "",
+      "infiniteReplicable": false,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "implantDifficulty": 1,
+      "qualityScore": 85,
+      "dimensions": {
+        "engagement": 15,
+        "maleFit": 21,
+        "replicability": 19,
+        "implantNaturalness": 17,
+        "completeness": 13
+      },
+      "implantGuide": {
+        "exactTiming": "图文正文第二句转折处（或滑动多图的第二张聊天截图中）",
+        "visualHook": "配图使用深夜街景/餐桌双人份无露脸空镜，附带一张与甜妹的走心语音通话时长截图",
+        "copyScript": "正文改写：『台灣交友｜真的好想找個人一起吃飯聊天看電影…原本找了好久都碰壁，最後試著在Laya深夜語音匹配，居然遇到一個超溫柔的台北妹子，今晚準備第一次連麥通話了』",
+        "commentSeedScript": "小号A评论：『認真問，這上面男生排得到正常台灣妹子嗎？』；小号B回复：『看運氣，但Laya深夜語音房蠻多活人甜妹在線掛機聽歌的，比純滑卡好聊太多』"
+      },
+      "replicationSteps": [
+        "第一步（底版制作）：复制原帖『台湾交友、找人吃饭聊天看电影、最后再试一次』的高共鸣破防文案，作为 Threads 爆款开门钩子；",
+        "第二步（植入卡点）：正文后半段增加情绪反转，提及『原本快放弃，直到在语音交友平台连麦遇到声音好听的同城女生』，自然引出高效破冰体验；",
+        "第三步（素材包装）：搭配一张无真人露脸的微醺小酒馆空镜或带有『连麦通话中』氛围的手机界面截图，增强真实感；",
+        "第四步（评论区承接）：发布后利用小号在评论区以『求App名字/是不是托』展开真实讨论，引出 Laya 品牌词并沉淀转化。"
+      ],
+      "auditEngine": "gemini:gemini-3.8-flash",
+      "contentHash": "6d285566bb6e1ee2",
+      "mediaFingerprint": "",
+      "favorited": false,
+      "markedUsed": false,
+      "feishuSynced": true,
+      "feishuSyncedAt": "2026-12-28T09:38:40.396Z",
+      "customValues": {
+        "hookStyle": "渴望陪伴找搭子"
+      },
+      "feishuCoverTokens": {
+        "QeUGb7sJ1aT9CesSsP0cY8s8n3c": "Hyq2bjnglo5LHWxknegc1uDrnmf"
+      }
+    },
+    {
+      "id": "smp_my733lad_ceb30d",
+      "platform": "threads",
+      "mediaType": "image",
+      "mergedPlatforms": [
+        "threads"
+      ],
+      "alternateUrls": [],
+      "duplicateCount": 1,
+      "title": "我也不想單身了啦 但怎麼遇到的都是交友圈很亂的男人😮‍💨",
+      "fullText": "我也不想單身了啦 但怎麼遇到的都是交友圈很亂的男人😮‍💨",
+      "videoUrl": "https://www.threads.com/@_its_geeee/post/DheX4n-EmQv",
+      "coverUrl": "./covers/fp_th_f95df0d7.jpg",
+      "publishedAt": "2026-12-28T01:56:37.000Z",
+      "collectedAt": "2026-12-28T09:37:59.559Z",
+      "durationSec": 0,
+      "bgm": "图文热帖（无音频）",
+      "plays": 2310,
+      "likes": 42,
+      "comments": 34,
+      "shares": 0,
+      "bookmarks": 11,
+      "topComments": [],
+      "authorHandle": "_its_geeee",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "categoryGroup": "generic",
+      "exposedBrands": [],
+      "contentType": "纯文字热帖/串文类",
+      "replicableTemplateType": "",
+      "infiniteReplicable": false,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "implantDifficulty": 2,
+      "qualityScore": 87,
+      "dimensions": {
+        "engagement": 16,
+        "maleFit": 21,
+        "replicability": 20,
+        "implantNaturalness": 18,
+        "completeness": 12
+      },
+      "implantGuide": {
+        "exactTiming": "正文第 1 句痛点反问后立即转折（纯文字/串文第 2 屏断句处）",
+        "visualHook": "Threads 极简黑底白字排版，或搭配一张深夜台灯/耳机空镜氛围图，不露脸",
+        "copyScript": "文案改写为：『我也不想单身了啦，但怎么现实里遇到的圈子都好乱😮‍💨 后来被朋友安利去语音房，本来只想睡前随便找个干净声音连麦挂着，结果匹配到一个聊天超真诚、作息规律的台湾男生，直接聊到天亮…果然不看脸先听声音反而能遇到真诚的人』",
+        "commentSeedScript": "小号A假装好奇评论：『求问这是什么交友软件？也想找圈子干净的连麦』；小号B自然解答：『是 Laya，深夜随机语音匹配那个，很多大学生和宅家男生，比滑动看脸的靠谱很多』"
+      },
+      "replicationSteps": [
+        "第一步（底版制作）：利用 Threads 平台原生的高互动吐槽模板，以女生想脱单但厌倦乱圈子为痛点切入，天然激发男性用户自荐与好感；",
+        "第二步（植入卡点）：文案中段顺理成章转折到『放弃看脸软件、改用语音匹配倾听声音』，将干净、真诚的标签与语音连麦深度绑定；",
+        "第三步（节奏包装）：文字控制在 100 字以内，段落分明，语气保持口语化软萌与真实感，尾部留互动反问引导回复；",
+        "第四步（评论区承接）：发布后立即安排矩阵号在评论区以『求指路/自荐圈子干净』展开讨论，顺势露出 Laya 语音交友属性。"
+      ],
+      "auditEngine": "gemini:gemini-3.8-flash",
+      "contentHash": "59f80cb5c8dae0a6",
+      "mediaFingerprint": "",
+      "favorited": false,
+      "markedUsed": false,
+      "feishuSynced": true,
+      "feishuSyncedAt": "2026-12-28T09:38:26.672Z",
+      "customValues": {
+        "hookStyle": "脱单破防共鸣"
+      },
+      "feishuCoverTokens": {
+        "QeUGb7sJ1aT9CesSsP0cY8s8n3c": "GfwIbBcCgoiYR3xZYeWc07FunBg"
+      }
+    },
+    {
+      "id": "smp_my733acm_99dc82",
+      "platform": "threads",
+      "mediaType": "text",
+      "mergedPlatforms": [
+        "threads"
+      ],
+      "alternateUrls": [],
+      "duplicateCount": 1,
+      "title": "兔子🐇新手coser 目標一千粉💦 cn 兔子 （也可以叫我兔兔） 粉絲名 #兔耳朵 可以在主頁標我或標粉絲名🫶🏻 c齡2025 8.8 台中人 聊天基本會秒回488 ",
+      "fullText": "兔子🐇新手coser 目標一千粉💦 cn 兔子 （也可以叫我兔兔） 粉絲名 #兔耳朵 可以在主頁標我或標粉絲名🫶🏻 c齡2025 8.8 台中人 聊天基本會秒回488 followers",
+      "videoUrl": "https://www.threads.com/@3943_.cos9",
+      "coverUrl": "./covers/fp_th_1f4af3a0.jpg",
+      "publishedAt": "2026-12-28T09:36:47.504Z",
+      "collectedAt": "2026-12-28T09:37:44.998Z",
+      "durationSec": 0,
+      "bgm": "纯文字热帖（无音频）",
+      "plays": 10248,
+      "likes": 488,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 122,
+      "topComments": [],
+      "authorHandle": "3943_.cos9",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "categoryGroup": "generic",
+      "exposedBrands": [],
+      "contentType": "纯文字热帖/串文类",
+      "replicableTemplateType": "纯文字互动/吐槽串文型",
+      "infiniteReplicable": true,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "implantDifficulty": 1,
+      "qualityScore": 81,
+      "dimensions": {
+        "engagement": 13,
+        "maleFit": 17,
+        "replicability": 19,
+        "implantNaturalness": 19,
+        "completeness": 13
+      },
+      "implantGuide": {
+        "exactTiming": "第 2 段情绪转折处（引出声音匹配体验，非硬广直推）",
+        "visualHook": "纯文字第一视角克制描述使用细节，如「在 Laya 随手挂了个匿名语音房」，不贴下载链接",
+        "copyScript": "正文直接套用：「以为深夜语音匹配到的都是高冷慢热，结果刚连上3秒对面妹妹直接叫哥哥问睡不着要不要一起挂机听歌…谁懂这种顶不住的瞬间」",
+        "commentSeedScript": "主号不留链接防限流；发布 2 分钟后小号A评论：「求问这是什么聊天软件？怎么我平时匹配不到这么会聊的妹妹」，小号B回复：「看着像 Laya，开深夜语音速配基本秒接，回复超快」"
+      },
+      "replicationSteps": [
+        "1. 文案/图文改写：保留高赞原帖第一句钩子和情绪节奏，改成夜间男性第一视角分享；",
+        "2. 软广埋点：在正文后半段或第 2 张截图自然提及语音连麦细节，也可直接用录屏工作台一键转成聊天录屏视频；",
+        "3. 互动助推：发布至 THREADS 后用双小号在评论区完成「问软件名 -> 答 Laya」自然引流。"
+      ],
+      "auditEngine": "local_free_smart_engine",
+      "contentHash": "859e7f382912d59e",
+      "mediaFingerprint": "",
+      "favorited": false,
+      "markedUsed": false,
+      "feishuSynced": true,
+      "feishuSyncedAt": "2026-12-28T09:38:01.162Z",
+      "customValues": {
+        "hookStyle": "甜妹反差主动"
+      },
+      "feishuCoverTokens": {
+        "QeUGb7sJ1aT9CesSsP0cY8s8n3c": "PwGGblkkvoWZQexrMeyc7goHnYb"
+      }
+    },
+    {
+      "id": "smp_my72wfuy_d72431",
+      "platform": "instagram",
+      "mediaType": "video",
+      "mergedPlatforms": [
+        "instagram"
+      ],
+      "alternateUrls": [],
+      "duplicateCount": 1,
+      "title": "谁能拒绝一只会说“晚安”的小猫呢？这声音我能听亿遍！",
+      "fullText": "谁能拒绝一只会说“晚安”的小猫呢？这声音我能听亿遍！",
+      "videoUrl": "https://www.instagram.com/reel/DHuyBwvxzzY/",
+      "coverUrl": "./covers/fp_in_04d31d0c.jpg",
+      "publishedAt": "2025-03-28T05:16:49.000Z",
+      "collectedAt": "2026-12-28T09:32:25.546Z",
+      "durationSec": 16,
+      "bgm": "浏览器真实音频",
+      "plays": 1261832,
+      "likes": 50396,
+      "comments": 46,
+      "shares": 0,
+      "bookmarks": 12599,
+      "topComments": [],
+      "authorHandle": "qingqingye8618",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "categoryGroup": "competitor",
+      "exposedBrands": [],
+      "contentType": "素材混剪类",
+      "replicableTemplateType": "",
+      "infiniteReplicable": false,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "implantDifficulty": 2,
+      "qualityScore": 92,
+      "dimensions": {
+        "engagement": 18,
+        "maleFit": 23,
+        "replicability": 19,
+        "implantNaturalness": 18,
+        "completeness": 14
+      },
+      "implantGuide": {
+        "exactTiming": "第 06 秒（小猫张嘴发出软糯声线、字幕提示“晚安”时，转折切入聊天/连麦悬浮窗）",
+        "visualHook": "画面右上方半透明悬浮【语音连麦进行中 00:45:12】小组件，并在底部淡入气泡文案：『昨晚在软件上匹配到的猫系甜妹，非要录这条声音给我听』",
+        "copyScript": "正文改成：『睡不着随手开了一把语音连麦，没想到匹配到一个声音跟猫咪一样软的妹子…听到这句晚安直接失眠变心动，这声线我真能单曲循环一整晚！』",
+        "commentSeedScript": "小号A评论：『救命这声音也太绝了吧，这是哪里的神仙妹妹啊？』；作者/小号B置顶回复：『在 Laya 深夜盲盒连麦随手匹到的，声音主页还挂着猫咪头像，反差感拉满了』"
+      },
+      "replicationSteps": [
+        "第一步（素材准备）：收集一段无版权高萌小猫眨眼/打哈欠特写空镜（10-15秒），配上经过降噪与甜化处理的软妹“晚安”声线原声；",
+        "第二步（文案包装）：将纯萌宠内容改造为“网络连麦遇见的猫系声控甜妹”人设，打中男性对软萌、撒娇声线的天然好奇心；",
+        "第三步（视觉轻植入）：在视频后半段或首帧添加轻微的深夜语音通话悬浮球UI，营造真实连麦互动的暧昧沉浸感；",
+        "第四步（评论区截流转化）：在评论区用互动提问“想要这种声音哄睡还是被御姐骂”引导评论，并通过小号指路 Laya 语音交友获取软妹声源。"
+      ],
+      "auditEngine": "gemini:gemini-3.8-flash",
+      "contentHash": "1851253353c1a167",
+      "mediaFingerprint": "",
+      "favorited": false,
+      "markedUsed": false,
+      "feishuSynced": true,
+      "feishuSyncedAt": "2026-12-28T09:33:30.496Z",
+      "customValues": {
+        "hookStyle": "声音治愈哄睡"
+      },
+      "feishuCoverTokens": {
+        "QeUGb7sJ1aT9CesSsP0cY8s8n3c": "HRNSbUTxUocrvmxEfe9cAzg9n9g"
+      }
+    },
     {
       "id": "smp_my1dprsf_f95b0e",
       "platform": "tiktok",
@@ -165,7 +837,7 @@
         "tiktok"
       ],
       "alternateUrls": [],
-      "duplicateCount": 1,
+      "duplicateCount": 2,
       "title": "8大全球最火交友APP 八卦糖2025-11-24",
       "fullText": "8大全球最火交友APP 八卦糖2025-11-24",
       "videoUrl": "https://www.tiktok.com/@happylife_lucylu/video/7576453982692969735",
@@ -229,7 +901,8 @@
       },
       "feishuCoverTokens": {
         "QeUGb7sJ1aT9CesSsP0cY8s8n3c": "T9hnbu1sQoNwaqx75FUcpsKEndc"
-      }
+      },
+      "updatedAt": "2026-12-28T09:40:48.615Z"
     },
     {
       "id": "smp_my1dl2hl_2022a1",
@@ -655,7 +1328,7 @@
         "tiktok"
       ],
       "alternateUrls": [],
-      "duplicateCount": 2,
+      "duplicateCount": 3,
       "title": "就讓網戀奔現成功的我們#laya （朋友介紹的然後奔現了） 詩涵 周11-2",
       "fullText": "就讓網戀奔現成功的我們#laya （朋友介紹的然後奔現了） 詩涵 周11-2",
       "videoUrl": "https://www.tiktok.com/@user2987833281510/video/7703496062895394078",
@@ -717,7 +1390,7 @@
       "feishuCoverTokens": {
         "QeUGb7sJ1aT9CesSsP0cY8s8n3c": "TvOEbUdgyo3vQOx96gLcQi3Pnxd"
       },
-      "updatedAt": "2026-12-24T09:46:33.660Z"
+      "updatedAt": "2026-12-28T09:40:48.613Z"
     },
     {
       "id": "smp_mwxdbol8_e3644f",
@@ -5346,6 +6019,486 @@
   ],
   "trash": [
     {
+      "id": "trsh_my737hon_a27071",
+      "trashType": "auto_filtered",
+      "filterCategory": "无法复刻过滤",
+      "vetoReason": "样本为俄罗斯女性真人出镜交友/相亲短视频，包含明确的真人面部实拍画面，直接触发真人露脸一票否决规则（hasHumanFace），且高度依赖真人外籍模特拍摄，运营团队无法实现无真人低成本批量复刻。",
+      "platform": "tiktok",
+      "mediaType": "video",
+      "title": "她向往中国 想认识中国朋友#俄罗斯美女 #外国人在中国 #异国风情 #跨国婚姻 #交友 丽娅11-5",
+      "fullText": "她向往中国 想认识中国朋友#俄罗斯美女 #外国人在中国 #异国风情 #跨国婚姻 #交友 丽娅11-5",
+      "videoUrl": "https://www.tiktok.com/@liya888888_/video/7704894865519217940",
+      "coverUrl": "./covers/fp_ti_a8f8b731.jpg",
+      "publishedAt": "2026-12-28T09:40:48.602Z",
+      "trashedAt": "2026-12-28T09:41:01.127Z",
+      "durationSec": 16,
+      "bgm": "浏览器真实音频",
+      "plays": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 0,
+      "topComments": [],
+      "authorHandle": "liya888888_",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 33,
+      "hasHumanFace": true,
+      "isGameRelated": false,
+      "contentHash": "4670502df5fd2ee1",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my736q61_7233ab",
+      "trashType": "auto_filtered",
+      "filterCategory": "硬广内容过滤",
+      "vetoReason": "视频为海外华人相亲群主真人出镜口播及征婚嘉宾露脸照片展示，明确命中真人露脸（hasHumanFace）一票否决规则；同时兼具私域微信群硬广导流与强真人依赖特性，运营无法低成本批量复刻。",
+      "platform": "tiktok",
+      "mediaType": "video",
+      "title": "#澳大利亚 #华人 #交友 #恋爱 #fyp 妞妈(交友群主)12-1",
+      "fullText": "#澳大利亚 #华人 #交友 #恋爱 #fyp 妞妈(交友群主)12-1",
+      "videoUrl": "https://www.tiktok.com/@gartleczzww/video/7714290204424604936",
+      "coverUrl": "./covers/fp_ti_adde61b3.jpg",
+      "publishedAt": "2026-12-28T09:39:25.507Z",
+      "trashedAt": "2026-12-28T09:40:25.465Z",
+      "durationSec": 16,
+      "bgm": "浏览器真实音频",
+      "plays": 1334,
+      "likes": 58,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 15,
+      "topComments": [],
+      "authorHandle": "gartleczzww",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 32,
+      "hasHumanFace": true,
+      "isGameRelated": false,
+      "contentHash": "b8bdc4ab29c53d77",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my735o3c_397b25",
+      "trashType": "auto_filtered",
+      "filterCategory": "无法复刻过滤",
+      "vetoReason": "视频属于传统海外华侨相亲中介模式（相亲女嘉宾'丽丽'真人自拍或露脸出镜征婚），命中真人露脸一票否决硬规则，运营团队无法免出镜低成本批量复刻。",
+      "platform": "tiktok",
+      "mediaType": "video",
+      "title": "#美国华侨 #相亲交友 #婚姻 #单身 #感情 丽丽10-4",
+      "fullText": "#美国华侨 #相亲交友 #婚姻 #单身 #感情 丽丽10-4",
+      "videoUrl": "https://www.tiktok.com/@user3172792678282/video/7692855031405579533",
+      "coverUrl": "./covers/fp_ti_2f1dab37.jpg",
+      "publishedAt": "2026-12-28T09:39:23.285Z",
+      "trashedAt": "2026-12-28T09:39:36.120Z",
+      "durationSec": 16,
+      "bgm": "浏览器真实音频",
+      "plays": 17526,
+      "likes": 762,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 191,
+      "topComments": [],
+      "authorHandle": "user3172792678282",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 40,
+      "hasHumanFace": true,
+      "isGameRelated": false,
+      "contentHash": "d6bacb047646878d",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my732ohq_0b67bf",
+      "trashType": "auto_filtered",
+      "filterCategory": "非男向/无关过滤",
+      "vetoReason": "文案内容属于女性个人修图自嘲及女仆Cos日常引流，既无异性恋爱交友痛点，也无任何可借鉴的聊天互动框架，属于与交友陪伴无关的女性向泛日常碎碎念，无法改造成男向交友钩子。",
+      "platform": "threads",
+      "mediaType": "text",
+      "title": "YL茠茠茠茠 我要活在美圖秀秀裡(〃▽〃) 女僕 日常 cos 全都在這裡790 followers",
+      "fullText": "YL茠茠茠茠 我要活在美圖秀秀裡(〃▽〃) 女僕 日常 cos 全都在這裡790 followers",
+      "videoUrl": "https://www.threads.com/@_caiyl",
+      "coverUrl": "./covers/fp_th_2a7d1a3d.jpg",
+      "publishedAt": "2026-12-28T09:36:47.196Z",
+      "trashedAt": "2026-12-28T09:37:16.670Z",
+      "durationSec": 0,
+      "bgm": "纯文字热帖（无音频）",
+      "plays": 21330,
+      "likes": 790,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 198,
+      "topComments": [],
+      "authorHandle": "_caiyl",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 0,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "4d63b3f765f2cf49",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my732gwu_d5c517",
+      "trashType": "auto_filtered",
+      "filterCategory": "非男向/无关过滤",
+      "vetoReason": "样本内容为抓取到的个人学历与性格标签简介（KGHS/NCTU/ENFP/发一些大学日常），不包含任何恋爱脱单、异性交友、深夜语音陪伴或暧昧互动话题，属于毫无交友心智与男性痛点的无关内容。",
+      "platform": "threads",
+      "mediaType": "text",
+      "title": "魏岑軒𝕂𝔾ℍ𝕊｜ℕℂ𝕋𝕌 𝕄𝔼 ｜ℕℂℍ𝕌 𝔼𝔼 ⋆⑅♪‎⸝⸝ 🎼 ᴱᴺᶠᴾ ⋆⑅♪‎⸝⸝ 發一些大學日常🤍9,814 followers",
+      "fullText": "魏岑軒𝕂𝔾ℍ𝕊｜ℕℂ𝕋𝕌 𝕄𝔼 ｜ℕℂℍ𝕌 𝔼𝔼 ⋆⑅♪‎⸝⸝ 🎼 ᴱᴺᶠᴾ ⋆⑅♪‎⸝⸝ 發一些大學日常🤍9,814 followers",
+      "videoUrl": "https://www.threads.com/@amber0226_",
+      "coverUrl": "./covers/fp_th_4dc79fdb.jpg",
+      "publishedAt": "2026-12-28T09:36:46.899Z",
+      "trashedAt": "2026-12-28T09:37:06.846Z",
+      "durationSec": 0,
+      "bgm": "纯文字热帖（无音频）",
+      "plays": 34404,
+      "likes": 9,
+      "comments": 814,
+      "shares": 0,
+      "bookmarks": 2,
+      "topComments": [],
+      "authorHandle": "amber0226_",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 25,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "8392bebb06aa1357",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my7329sm_28d998",
+      "trashType": "auto_filtered",
+      "filterCategory": "非男向/无关过滤",
+      "vetoReason": "样本仅抓取到账号名与粉丝数文本（'寶子阿寶日記📓7,947 followers'），完全缺失任何恋爱交友、深夜语音陪伴或异性暧昧聊天的实际语义与场景，属于受众错位及无实质内容的无关样本。",
+      "platform": "threads",
+      "mediaType": "text",
+      "title": "寶子阿寶日記📓7,947 followers",
+      "fullText": "寶子阿寶日記📓7,947 followers",
+      "videoUrl": "https://www.threads.com/@_qbao",
+      "coverUrl": "./covers/fp_th_6aac0343.jpg",
+      "publishedAt": "2026-12-28T09:36:46.518Z",
+      "trashedAt": "2026-12-28T09:36:57.622Z",
+      "durationSec": 0,
+      "bgm": "纯文字热帖（无音频）",
+      "plays": 39949,
+      "likes": 7,
+      "comments": 947,
+      "shares": 0,
+      "bookmarks": 2,
+      "topComments": [],
+      "authorHandle": "_qbao",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 33,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "f5ab577cae36536c",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my731kdm_e861fb",
+      "trashType": "auto_filtered",
+      "filterCategory": "非男向/无关过滤",
+      "vetoReason": "样本中文案提及的『Laya』为区块链及手机边缘计算AI Agent技术工具（Acurast Laya），属于同名无关技术项目，完全脱离男性恋爱交友、异性语音聊天与深夜陪伴场景，命中受众错位与无关事物一票否决。",
+      "platform": "x",
+      "mediaType": "image",
+      "title": "Mr.理想三旬(🌸,🍃)(FREE,WON).ai@Li888RealOct 25每天邮箱里一堆垃圾邮件，群聊里时不时冒出广告，甚至 AI Agent 收到的指令，也得先判",
+      "fullText": "Mr.理想三旬(🌸,🍃)(FREE,WON).ai@Li888RealOct 25每天邮箱里一堆垃圾邮件，群聊里时不时冒出广告，甚至 AI Agent 收到的指令，也得先判断有没有问题。 这些活，现在居然可以交给一部手机来干了。 最近 @Acurast 展示的 Laya，我觉得还挺值得关注的。 之前只看它玩俄罗斯方块，感觉挺有意思。这次仔细了解才发现，原来这玩意还能干这么多事。 Acurast@AcurastOct 20What if an AI running on a phone decided your next move? Meet Laya, an AI running on Acurast phones. Explore 9 live demos, from Snake, Tetris & Doom to AI chat moderation and prompt-injection defense. No account. No sign-up. Just experiment, play, and see what’s possible.",
+      "videoUrl": "https://x.com/Li888Real/status/2114313058445095262",
+      "coverUrl": "./covers/fp_x_04d6b72c.jpg",
+      "publishedAt": "2026-12-28T09:36:17.055Z",
+      "trashedAt": "2026-12-28T09:36:24.682Z",
+      "durationSec": 0,
+      "bgm": "图文热帖（无音频）",
+      "plays": 4568,
+      "likes": 72,
+      "comments": 72,
+      "shares": 1,
+      "bookmarks": 18,
+      "topComments": [],
+      "authorHandle": "Li888Real",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 23,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "ed6abc57002ebc20",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my730jai_05d62a",
+      "trashType": "auto_filtered",
+      "filterCategory": "非男向/无关过滤",
+      "vetoReason": "内容属于OpenAI DevDay科技发布会及AI Agent操作系统相关的纯行业资讯，与恋爱、脱单、异性语音交友等核心主题完全无关，命中受众错位与无关内容一票否决硬规则。",
+      "platform": "x",
+      "mediaType": "image",
+      "title": "Thugz@thugz001Sep 29OpenAI DevDay 2026：从卖模型，走向 Agent 的操作系统 OpenAI 昨天在 DevDay 2026 一口气发布了",
+      "fullText": "Thugz@thugz001Sep 29OpenAI DevDay 2026：从卖模型，走向 Agent 的操作系统 OpenAI 昨天在 DevDay 2026 一口气发布了 20 多项更新。 如果只看名字，会觉得这是一场产品大礼包：GPT‑6.1 Sol、Ultrafast、Agents API、Computer use、Decisions API、Codex Cloud、插件扩展、ChatGPT Space、Pages、dots…… read image descriptionMade with AI",
+      "videoUrl": "https://x.com/thugz001/status/2105142971394097163",
+      "coverUrl": "./covers/fp_x_0939ed36.jpg",
+      "publishedAt": "2026-12-28T09:35:08.700Z",
+      "trashedAt": "2026-12-28T09:35:36.618Z",
+      "durationSec": 0,
+      "bgm": "图文热帖（无音频）",
+      "plays": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 0,
+      "topComments": [],
+      "authorHandle": "thugz001",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 15,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "01ce56ca23d9f940",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my730eez_69c994",
+      "trashType": "auto_filtered",
+      "filterCategory": "非男向/无关过滤",
+      "vetoReason": "内容属于AI开源技术/决策模型（Ollama更新）的技术帖讨论，文中的'Laya'为同名AI决策模型而非恋爱交友产品，与恋爱交友、异性暧昧聊天及男性陪伴需求完全无关，触发无关内容一票否决。",
+      "platform": "x",
+      "mediaType": "text",
+      "title": "versatile@SyrianVeteransOct 30Ollama两周塞进20多个模型，连决策模型都单独列了一类 打开Ollama的更新清单，最扎眼的不是模型数量，而是它",
+      "fullText": "versatile@SyrianVeteransOct 30Ollama两周塞进20多个模型，连决策模型都单独列了一类 打开Ollama的更新清单，最扎眼的不是模型数量，而是它把“决策模型”单独拉出来列了11个：Clef-flash、D1、D1-omni、D3、Kev、Laya、Nimble、Nimble-v3、Pplx-decider、Strands-decider、Tev1。",
+      "videoUrl": "https://x.com/SyrianVeterans/status/2116276544780067279",
+      "coverUrl": "./covers/fp_x_f94de7d9.jpg",
+      "publishedAt": "2026-12-28T09:35:09.221Z",
+      "trashedAt": "2026-12-28T09:35:30.299Z",
+      "durationSec": 0,
+      "bgm": "纯文字热帖（无音频）",
+      "plays": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 0,
+      "topComments": [],
+      "authorHandle": "SyrianVeterans",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 20,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "7459cd61a9b435de",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my73091p_4204cb",
+      "trashType": "auto_filtered",
+      "filterCategory": "非男向/无关过滤",
+      "vetoReason": "该内容为IT技术开源教程（Jev Cookbook / 大模型决策与部署），文案提及的Laya属于技术框架/游戏引擎相关概念，与恋爱交友、异性语音聊天及男性脱单完全无关，属于典型的无关同名技术贴，命中一票否决。",
+      "platform": "x",
+      "mediaType": "image",
+      "title": "wang yiming@wangyiming34110Sep 27⚡Jev Cookbook 开源了：一条从概念到项目的 System One 入门路线。 从 Jupyter ",
+      "fullText": "wang yiming@wangyiming34110Sep 27⚡Jev Cookbook 开源了：一条从概念到项目的 System One 入门路线。 从 Jupyter 里的 Choice、Score、Noul 三种问题原语，到 实战、语音智能家居、Jev × 大模型评测、Agent 集成，再到 Laya 本地部署与微调。 一个适合中国宝宝学习jev的教程来啦～ 📚GitHub - datawhalechina/jev-cookbook: 面向 System One 决策模型的开源中文教程与评测库：实测 Jev 1.16、Gemini Decision 2 与...From github.com",
+      "videoUrl": "https://x.com/wangyiming34110/status/2104225253035757693",
+      "coverUrl": "./covers/fp_x_992e485b.jpg",
+      "publishedAt": "2026-12-28T09:35:08.951Z",
+      "trashedAt": "2026-12-28T09:35:23.341Z",
+      "durationSec": 0,
+      "bgm": "图文热帖（无音频）",
+      "plays": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 0,
+      "topComments": [],
+      "authorHandle": "wangyiming34110",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 15,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "9c9babfc0603c9ad",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my73054a_d04abe",
+      "trashType": "auto_filtered",
+      "filterCategory": "非男向/无关过滤",
+      "vetoReason": "样本讨论的是AI出海开源决策模型评测（Jev vs OpenDecider、Laya、open-jev），文中的Laya系同名开源AI/技术模型，与恋爱交友、异性语音匹配或男性情感陪伴需求彻底无关，属于同名无关事物与受众严重错位。",
+      "platform": "x",
+      "mediaType": "image",
+      "title": "Kendal｜出海小站实验@KendalFinanceOct 2新实验：Jev vs 三个开源决策模型（OpenDecider、Laya、open-jev）。 同一道题：2,9",
+      "fullText": "Kendal｜出海小站实验@KendalFinanceOct 2新实验：Jev vs 三个开源决策模型（OpenDecider、Laya、open-jev）。 同一道题：2,974 条语音助手指令，60 选 1，不给任何例子。 Jev 81.7% OpenDecider 54.4% open-jev 52.9% Laya 43.9%（多语言版）/ 37.3% 差距 27～45 个百分点，去掉训练集里出现过的题也一样。",
+      "videoUrl": "https://x.com/KendalFinance/status/2105972414320611505",
+      "coverUrl": "./covers/fp_x_901497ea.jpg",
+      "publishedAt": "2026-12-28T09:35:08.438Z",
+      "trashedAt": "2026-12-28T09:35:18.250Z",
+      "durationSec": 0,
+      "bgm": "图文热帖（无音频）",
+      "plays": 126,
+      "likes": 2,
+      "comments": 2,
+      "shares": 0,
+      "bookmarks": 1,
+      "topComments": [],
+      "authorHandle": "KendalFinance",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 12,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "aee3b978f568d085",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my72yi08_d9d1a9",
+      "trashType": "auto_filtered",
+      "filterCategory": "硬广内容过滤",
+      "vetoReason": "一票否决：文案或热评出现直白硬广推销话术（命中规则 (?:^|\\s)社團\\s+.{1,40}公開\\s*·|粉絲專頁\\s+.{1,40}追蹤者）",
+      "platform": "facebook",
+      "mediaType": "text",
+      "title": "社團 6.7.8年級單身社團公開 · 9,961 位成員 · 一天 90 則以上貼文Good Night Images公開 · 2,410 位成員 · 一天 90 則以上貼文霄",
+      "fullText": "社團 6.7.8年級單身社團公開 · 9,961 位成員 · 一天 90 則以上貼文Good Night Images公開 · 2,410 位成員 · 一天 90 則以上貼文霄如聚 情誼緣私密 · 1.9 萬位成員 · 一天 90 則以上貼文查看全部",
+      "videoUrl": "https://www.facebook.com/groups/1717106375983654",
+      "coverUrl": "./covers/fp_fa_85ab06bb.jpg",
+      "publishedAt": "2026-12-28T09:34:01.569Z",
+      "trashedAt": "2026-12-28T09:34:01.641Z",
+      "durationSec": 0,
+      "bgm": "纯文字热帖（无音频）",
+      "plays": 5670,
+      "likes": 90,
+      "comments": 90,
+      "shares": 0,
+      "bookmarks": 23,
+      "topComments": [],
+      "authorHandle": "social_creator",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "competitor",
+      "qualityScore": 10,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "3274db9ada7b5708",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my72xuv1_df513e",
+      "trashType": "auto_filtered",
+      "filterCategory": "硬广内容过滤",
+      "vetoReason": "一票否决：文案或热评出现直白硬广推销话术（命中规则 (?:^|\\s)社團\\s+.{1,40}公開\\s*·|粉絲專頁\\s+.{1,40}追蹤者）",
+      "platform": "facebook",
+      "mediaType": "text",
+      "title": "社團 男女無禁忌交流區公開 · 7,131 位成員 · 一天 6 則貼文愛上---面相棧公開 · 2.1 萬位成員 · 一天 20 則以上貼文6.7.8年級單身社團公開 · 9",
+      "fullText": "社團 男女無禁忌交流區公開 · 7,131 位成員 · 一天 6 則貼文愛上---面相棧公開 · 2.1 萬位成員 · 一天 20 則以上貼文6.7.8年級單身社團公開 · 9,961 位成員 · 一天 90 則以上貼文查看全部",
+      "videoUrl": "https://www.facebook.com/groups/1505825501468899",
+      "coverUrl": "./covers/fp_fa_a04db882.jpg",
+      "publishedAt": "2026-12-28T09:33:31.587Z",
+      "trashedAt": "2026-12-28T09:33:31.645Z",
+      "durationSec": 0,
+      "bgm": "纯文字热帖（无音频）",
+      "plays": 858,
+      "likes": 20,
+      "comments": 9,
+      "shares": 0,
+      "bookmarks": 5,
+      "topComments": [],
+      "authorHandle": "social_creator",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "competitor",
+      "qualityScore": 10,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "195cb927f21d7aad",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my72w7iv_0d8537",
+      "trashType": "auto_filtered",
+      "filterCategory": "非男向/无关过滤",
+      "vetoReason": "内容属于朋友间整蛊/无厘头搞笑向抽象网络梗（标签带#抽象 #艾特你朋友），完全脱离异性恋爱交友、深夜语音陪伴或暧昧破冰场景，无法吸引并转化男性交友目标受众。",
+      "platform": "instagram",
+      "mediaType": "video",
+      "title": "催朋友睡覺#艾特你朋友 #抽象 #流量 #fpy",
+      "fullText": "催朋友睡覺#艾特你朋友 #抽象 #流量 #fpy",
+      "videoUrl": "https://www.instagram.com/reel/DGvQZEvhwZ-/",
+      "coverUrl": "./covers/fp_in_7485e293.jpg",
+      "publishedAt": "2025-03-03T13:11:09.000Z",
+      "trashedAt": "2026-12-28T09:32:14.743Z",
+      "durationSec": 16,
+      "bgm": "浏览器真实音频",
+      "plays": 3398974,
+      "likes": 117206,
+      "comments": 0,
+      "shares": 0,
+      "bookmarks": 29302,
+      "topComments": [],
+      "authorHandle": "emma._0613",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "competitor",
+      "qualityScore": 35,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "9747308fb5faf51a",
+      "mediaFingerprint": ""
+    },
+    {
+      "id": "trsh_my72ud3l_d6773c",
+      "trashType": "auto_filtered",
+      "filterCategory": "非男向/无关过滤",
+      "vetoReason": "该内容为歌手个人专辑发售周年的职业心路历程与创作感悟，属于明星艺人生活动态与文艺励志分享，与恋爱脱单、异性语音匹配、深夜暧昧陪伴完全无关，严重受众错位，命中受众错位一票否决规则。",
+      "platform": "instagram",
+      "mediaType": "image",
+      "title": "《摩天動物園》七週年🥳🔥❤️ 那是我成為獨立歌手後的第一張作品。 也是我第一次需要擔心許多無關音樂的事情。 我永遠會記得當年快要出專輯時有多無助，流多少眼淚，覺得世界有多黑",
+      "fullText": "《摩天動物園》七週年🥳🔥❤️ 那是我成為獨立歌手後的第一張作品。 也是我第一次需要擔心許多無關音樂的事情。 我永遠會記得當年快要出專輯時有多無助，流多少眼淚，覺得世界有多黑暗。 因為現實的確如我在專輯裡寫的那樣── 文明在進步，人心卻始終帶著原始的獸性。 轉眼就七年。 而也許你並不知道，七年前的那種迷惘，其實並不止於我重新開始之初。 因為即便你不再對世途險惡感到驚訝，只要你還在做新東西，迷惘就是常態。 那些「新東西」甚至不是造火箭那種遠在天邊的，可能只是作為一位獨立歌手，第一次要做巡演；或者作為一位創作者，第一次換一種形式。 從第一次製作一整張專輯； 到第一次把整張專輯變成一部音樂連續劇； 到第一次創作並演唱西班牙語； 到第一次做巡演； 到第一次把音樂表達不完的東西寫成小說⋯⋯ （已自動略去一切無關做作品的東西，例如看各領域合作方的公司簡介看到眼花，或跟律師團隊打電話打到我頭疼⋯⋯） 這些年，我做過多少我本不擅長的東西。 幾乎全部過程都無比艱難，也有不少效果不理想、慘痛長經驗的時候。 先別急著說什麼「專業的事情交給專業的人做」。 現實是，你要是對一個領域毫無認知，你甚至無法判斷誰才足夠「專業」，或者「專業」的結果具體該是什麼樣子的。 所以如果你真的有所追求，迷惘是必然的。 再不擅長的東西，你都必須去學、去建立認知。 再疼痛的過程，都是長肌肉的必經。 好消息是，這種疼痛並不專屬於你── 任何一個你眼中「專業」的人，都一定曾經歷過ta的「不擅長」時期。 這種疼痛也不會是永久的── 下一次當你再做一遍，你會發現它多多少少變容易了。 這種疼痛更不會是白費的── 無論結果，過程中你的心志都被磨練了，知識也增長了。 這何嘗不是又一種自由？ 即便你感到迷惘，那卻不能讓你止步。 或者說，當你不再必須「擅長」，你又能走得更遠。 寫過充滿批判的《摩天動物園》，寫過充滿希望的《啓示錄》，《自由的你》將是一番怎麼樣的景象？ 我只知道，當你不怕「失敗」，不怕「笨拙」，不怕承認人的渺小，宇宙能給你供應的還陸續有來。 有一種自由，或許只能在謙卑裡收穫。",
+      "videoUrl": "https://www.instagram.com/p/Dhcz3M2i-pu/",
+      "coverUrl": "./covers/fp_in_e20606c7.png",
+      "publishedAt": "2026-12-27T11:24:27.000Z",
+      "trashedAt": "2026-12-28T09:30:48.657Z",
+      "durationSec": 0,
+      "bgm": "图文热帖（无音频）",
+      "plays": 1149988,
+      "likes": 37036,
+      "comments": 548,
+      "shares": 1654,
+      "bookmarks": 9259,
+      "topComments": [],
+      "authorHandle": "gem0816",
+      "authorFollowers": 5000,
+      "authorAgeDays": 180,
+      "sourceKeyword": "",
+      "sourceBucket": "brand",
+      "qualityScore": 30,
+      "hasHumanFace": false,
+      "isGameRelated": false,
+      "contentHash": "9b2a1d04c816675d",
+      "mediaFingerprint": ""
+    },
+    {
       "id": "trsh_my1dpcoi_326019",
       "trashType": "auto_filtered",
       "filterCategory": "非男向/无关过滤",
@@ -6986,6 +8139,86 @@
   },
   "recentLogs": [
     {
+      "id": "log_my73chzi_94be48",
+      "time": "2026-12-28T09:44:54.798Z",
+      "operator": "定时任务 (17:30)",
+      "module": "采集引擎",
+      "action": "执行社媒采集任务 (防封浏览器静默抓)",
+      "status": "success",
+      "detail": "日期范围=不限发布日期，共抓取 40 条：合格入库 7 条，一票否决过滤废片 31 条，跨平台搬运合并 2 条，限流换IP重试 14 次",
+      "errorReason": ""
+    },
+    {
+      "id": "log_my736kkk_6f77ed",
+      "time": "2026-12-28T09:40:18.212Z",
+      "operator": "边抓边实时同步飞书",
+      "module": "飞书同步",
+      "action": "批量写入飞书表格",
+      "status": "success",
+      "detail": "成功同步 1 条合格样本至飞书总表及分表",
+      "errorReason": ""
+    },
+    {
+      "id": "log_my7351im_f6ccb6",
+      "time": "2026-12-28T09:39:06.862Z",
+      "operator": "1分钟实时同步守护",
+      "module": "飞书同步",
+      "action": "批量写入飞书表格",
+      "status": "success",
+      "detail": "成功同步 1 条合格样本至飞书总表及分表",
+      "errorReason": ""
+    },
+    {
+      "id": "log_my734h3g_9c68de",
+      "time": "2026-12-28T09:38:40.397Z",
+      "operator": "边抓边实时同步飞书",
+      "module": "飞书同步",
+      "action": "批量写入飞书表格",
+      "status": "success",
+      "detail": "成功同步 2 条合格样本至飞书总表及分表",
+      "errorReason": ""
+    },
+    {
+      "id": "log_my733mtm_3db0fd",
+      "time": "2026-12-28T09:38:01.162Z",
+      "operator": "边抓边实时同步飞书",
+      "module": "飞书同步",
+      "action": "批量写入飞书表格",
+      "status": "success",
+      "detail": "成功同步 1 条合格样本至飞书总表及分表",
+      "errorReason": ""
+    },
+    {
+      "id": "log_my733ace_96f8cc",
+      "time": "2026-12-28T09:37:44.990Z",
+      "operator": "AI视觉审核器",
+      "module": "视觉大模型审核",
+      "action": "调用多模态API异常",
+      "status": "warning",
+      "detail": "样本「兔子🐇新手coser 目標一千粉💦 cn 兔」视觉接口报错，已切换本地0费用智能审片",
+      "errorReason": "代理TLS请求超时"
+    },
+    {
+      "id": "log_my72xtz4_51f3e3",
+      "time": "2026-12-28T09:33:30.496Z",
+      "operator": "边抓边实时同步飞书",
+      "module": "飞书同步",
+      "action": "批量写入飞书表格",
+      "status": "success",
+      "detail": "成功同步 1 条合格样本至飞书总表及分表",
+      "errorReason": ""
+    },
+    {
+      "id": "log_my6yrqt7_79f1da",
+      "time": "2026-12-28T07:36:48.005Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_my6n6ys2_f6c5b9",
       "time": "2026-12-28T02:12:42.770Z",
       "operator": "新媒体运营团队",
@@ -7104,86 +8337,6 @@
       "status": "warning",
       "detail": "样本「很喜歡他啊⋯#流量 #文案 #聊天記錄 7iet」视觉接口报错，已切换本地0费用智能审片",
       "errorReason": "Client network socket disconnected before secure TLS connection was established"
-    },
-    {
-      "id": "log_my1doas0_62af6a",
-      "time": "2026-12-24T09:47:24.432Z",
-      "operator": "AI视觉审核器",
-      "module": "视觉大模型审核",
-      "action": "调用多模态API异常",
-      "status": "warning",
-      "detail": "样本「#华人 #华人交友 #单身 丽雅10-18」视觉接口报错，已切换本地0费用智能审片",
-      "errorReason": "代理TLS请求超时"
-    },
-    {
-      "id": "log_my1dnv8c_70ddc9",
-      "time": "2026-12-24T09:47:04.284Z",
-      "operator": "边抓边实时同步飞书",
-      "module": "飞书同步",
-      "action": "批量写入飞书表格",
-      "status": "success",
-      "detail": "成功同步 1 条合格样本至飞书总表及分表",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my1dlmpq_299cf1",
-      "time": "2026-12-24T09:45:19.934Z",
-      "operator": "1分钟实时同步守护",
-      "module": "飞书同步",
-      "action": "批量写入飞书表格",
-      "status": "success",
-      "detail": "成功同步 1 条合格样本至飞书总表及分表",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my1dl42y_a60f9b",
-      "time": "2026-12-24T09:44:55.786Z",
-      "operator": "1分钟实时同步守护",
-      "module": "飞书同步",
-      "action": "批量写入飞书表格",
-      "status": "success",
-      "detail": "成功同步 2 条合格样本至飞书总表及分表",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my1dki1w_aefa10",
-      "time": "2026-12-24T09:44:27.236Z",
-      "operator": "边抓边实时同步飞书",
-      "module": "飞书同步",
-      "action": "批量写入飞书表格",
-      "status": "success",
-      "detail": "成功同步 1 条合格样本至飞书总表及分表",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my16q1k5_ecbc7f",
-      "time": "2026-12-24T06:32:48.485Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my0y1s41_20b56e",
-      "time": "2026-12-24T02:29:59.569Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_mxzy1hkp_32dd52",
-      "time": "2026-12-23T09:41:59.737Z",
-      "operator": "定时任务 (17:30)",
-      "module": "采集引擎",
-      "action": "执行社媒采集任务 (防封浏览器静默抓)",
-      "status": "warning",
-      "detail": "日期范围=不限发布日期，共抓取 0 条：合格入库 0 条，一票否决过滤废片 0 条，跨平台搬运合并 0 条，限流换IP重试 120 次",
-      "errorReason": ""
     }
   ]
 }
