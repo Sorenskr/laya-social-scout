@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T16:51:46.729Z",
+  "updatedAt": "2026-12-28T17:54:05.450Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://sql-bomb-then-nathan.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-28T16:51:46.705Z",
+  "remoteTunnelUrl": "https://spots-thumb-interracial-caps.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-28T17:54:05.426Z",
   "remotePinRequired": true,
   "crawlJob": {
     "id": "job_my72tu1v_d8db40",
@@ -8142,6 +8142,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_my7ilndm_53d057",
+      "time": "2026-12-28T16:51:55.930Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_my7iir7f_44a40a",
       "time": "2026-12-28T16:49:40.923Z",
       "operator": "新媒体运营团队",
@@ -8324,16 +8334,6 @@
     {
       "id": "log_my6yrqt7_79f1da",
       "time": "2026-12-28T07:36:48.005Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my6n6ys2_f6c5b9",
-      "time": "2026-12-28T02:12:42.770Z",
       "operator": "新媒体运营团队",
       "module": "GitHub同步",
       "action": "一键同步网页与最新视频封面到 GitHub",
