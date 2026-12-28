@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:44:54.895Z",
+  "updatedAt": "2026-12-28T11:54:42.013Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://streaming-revisions-drivers-engineering.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-28T07:36:38.329Z",
+  "remoteTunnelUrl": "https://clothing-examined-symposium-excessive.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-28T11:54:41.903Z",
   "remotePinRequired": true,
   "crawlJob": {
     "id": "job_my72tu1v_d8db40",
@@ -31,7 +31,7 @@
     "qualifiedCount": 7,
     "filteredTrash": 31,
     "filteredCount": 31,
-    "feishuSyncedCount": 5,
+    "feishuSyncedCount": 6,
     "duplicatesMerged": 2,
     "rateLimitRetries": 14,
     "recentFoundSamples": [
@@ -86,6 +86,10 @@
     ],
     "currentStep": "本次抓取完成！留下 7 条好视频，踢掉 31 条废片",
     "liveLogs": [
+      {
+        "time": "17:45:09",
+        "text": "📤 刚刚抓到的好内容已实时写进今日飞书表格（累计 6 条）"
+      },
       {
         "time": "17:44:54",
         "text": "🎉 抓取收工：共看 40 条，留下好视频 7 条，踢掉废片 31 条"
@@ -201,10 +205,6 @@
       {
         "time": "17:43:18",
         "text": "⏳ 正在后台标签页拟人停顿 5 秒，等页面帖子和封面加载完…"
-      },
-      {
-        "time": "17:43:18",
-        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Litmatch 聊天」…"
       }
     ]
   },
@@ -341,10 +341,13 @@
       "mediaFingerprint": "",
       "favorited": false,
       "markedUsed": false,
-      "feishuSynced": false,
-      "feishuSyncedAt": "",
+      "feishuSynced": true,
+      "feishuSyncedAt": "2026-12-28T09:45:09.365Z",
       "customValues": {
         "hookStyle": "同城甜妹主动交友"
+      },
+      "feishuCoverTokens": {
+        "QeUGb7sJ1aT9CesSsP0cY8s8n3c": "GQLSbWxGroE8i6xzEpscedkYn1d"
       }
     },
     {
@@ -8139,6 +8142,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_my73ct85_4d10a9",
+      "time": "2026-12-28T09:45:09.365Z",
+      "operator": "边抓边实时同步飞书",
+      "module": "飞书同步",
+      "action": "批量写入飞书表格",
+      "status": "success",
+      "detail": "成功同步 1 条合格样本至飞书总表及分表",
+      "errorReason": ""
+    },
+    {
       "id": "log_my73chzi_94be48",
       "time": "2026-12-28T09:44:54.798Z",
       "operator": "定时任务 (17:30)",
@@ -8327,16 +8340,6 @@
       "status": "success",
       "detail": "日期范围=不限发布日期，共抓取 35 条：合格入库 6 条，一票否决过滤废片 26 条，跨平台搬运合并 3 条，限流换IP重试 30 次",
       "errorReason": ""
-    },
-    {
-      "id": "log_my1dprse_2bc721",
-      "time": "2026-12-24T09:48:33.134Z",
-      "operator": "AI视觉审核器",
-      "module": "视觉大模型审核",
-      "action": "调用多模态API异常",
-      "status": "warning",
-      "detail": "样本「很喜歡他啊⋯#流量 #文案 #聊天記錄 7iet」视觉接口报错，已切换本地0费用智能审片",
-      "errorReason": "Client network socket disconnected before secure TLS connection was established"
     }
   ]
 }
