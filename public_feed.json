@@ -1,212 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T17:54:05.450Z",
+  "updatedAt": "2026-12-29T02:03:18.134Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://spots-thumb-interracial-caps.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-28T17:54:05.426Z",
+  "remoteTunnelUrl": "https://corrected-mins-hong-newark.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-29T02:03:18.100Z",
   "remotePinRequired": true,
   "crawlJob": {
-    "id": "job_my72tu1v_d8db40",
     "running": false,
-    "startedAt": "2026-12-28T09:30:23.980Z",
-    "finishedAt": "2026-12-28T09:44:54.798Z",
-    "mode": "fingerprint",
-    "browserChannelLabel": "🛡️ 指纹/防封浏览器通道",
-    "platforms": [
-      "instagram",
-      "facebook",
-      "x",
-      "threads",
-      "tiktok"
-    ],
-    "dateFrom": "",
-    "dateTo": "",
-    "dateRangeLabel": "不限发布日期",
-    "targetMax": 40,
-    "progressPct": 100,
-    "totalFetched": 40,
-    "fetchedCount": 40,
-    "qualifiedAdded": 7,
-    "qualifiedCount": 7,
-    "filteredTrash": 31,
-    "filteredCount": 31,
-    "feishuSyncedCount": 6,
-    "duplicatesMerged": 2,
-    "rateLimitRetries": 14,
-    "recentFoundSamples": [
-      {
-        "id": "smp_my73chzh_7e3190",
-        "title": "欸我最近真的交了好多朋友😎 高雄 阿拉蕾2022-11-14",
-        "platform": "tiktok",
-        "coverUrl": "./covers/fp_ti_f2f681cc.jpg",
-        "likes": 4969,
-        "qualityScore": 86
-      },
-      {
-        "id": "smp_my7368hi_d1fa74",
-        "title": "#美国🇺🇸 #华人 #华人 #交友 #提到了你 西西在美国🇺🇸7-19",
-        "platform": "tiktok",
-        "coverUrl": "./covers/fp_ti_95acee95.jpg",
-        "likes": 488,
-        "qualityScore": 83
-      },
-      {
-        "id": "smp_my7345si_90efa4",
-        "title": "只想單純交友 有人願意和我打招呼認識一下嗎？",
-        "platform": "threads",
-        "coverUrl": "./covers/fp_th_ce96d782.jpg",
-        "likes": 15,
-        "qualityScore": 85
-      },
-      {
-        "id": "smp_my733v3w_06b35b",
-        "title": "台灣交友 好想找個人一起吃飯，聊天看電影 找了好久沒找不到 最後再試一次",
-        "platform": "threads",
-        "coverUrl": "./covers/fp_th_6486512a.jpg",
-        "likes": 54,
-        "qualityScore": 85
-      },
-      {
-        "id": "smp_my733lad_ceb30d",
-        "title": "我也不想單身了啦 但怎麼遇到的都是交友圈很亂的男人😮‍💨",
-        "platform": "threads",
-        "coverUrl": "./covers/fp_th_f95df0d7.jpg",
-        "likes": 42,
-        "qualityScore": 87
-      },
-      {
-        "id": "smp_my733acm_99dc82",
-        "title": "兔子🐇新手coser 目標一千粉💦 cn 兔子 （也可以叫我兔兔） 粉絲名 #兔耳朵 可以在主頁標我或標粉絲名🫶🏻 c齡2025 8.8 台中人 聊天基本會秒回488 ",
-        "platform": "threads",
-        "coverUrl": "./covers/fp_th_1f4af3a0.jpg",
-        "likes": 488,
-        "qualityScore": 81
-      }
-    ],
-    "currentStep": "本次抓取完成！留下 7 条好视频，踢掉 31 条废片",
-    "liveLogs": [
-      {
-        "time": "17:45:09",
-        "text": "📤 刚刚抓到的好内容已实时写进今日飞书表格（累计 6 条）"
-      },
-      {
-        "time": "17:44:54",
-        "text": "🎉 抓取收工：共看 40 条，留下好视频 7 条，踢掉废片 31 条"
-      },
-      {
-        "time": "17:44:54",
-        "text": "✅ 留下好视频《欸我最近真的交了好多朋友😎 高雄 》(86分 · 大封面已保存)"
-      },
-      {
-        "time": "17:44:38",
-        "text": "🔄 「Litmatch 聊天」遇到拦截，已自动换新IP改搜「Litmatch 交友」成功！"
-      },
-      {
-        "time": "17:44:38",
-        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 1 条内容（含视频/图文/文字）"
-      },
-      {
-        "time": "17:44:26",
-        "text": "⏳ 正在后台标签页拟人停顿 4 秒，等页面帖子和封面加载完…"
-      },
-      {
-        "time": "17:44:26",
-        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Litmatch 交友」…"
-      },
-      {
-        "time": "17:44:26",
-        "text": "🔍 正在去 TikTok 搜「Litmatch 交友」（防封静默窗口）"
-      },
-      {
-        "time": "17:44:26",
-        "text": "⚠️ 在 TikTok 搜「Litmatch chat」没抓到东西，正在换新IP改搜「Litmatch 交友」…"
-      },
-      {
-        "time": "17:44:23",
-        "text": "🌐 TikTok 正在通过公开检索通道补充搜「Litmatch chat」…"
-      },
-      {
-        "time": "17:44:22",
-        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 0 条内容（含视频/图文/文字）"
-      },
-      {
-        "time": "17:44:14",
-        "text": "⏳ 正在后台标签页拟人停顿 4 秒，等页面帖子和封面加载完…"
-      },
-      {
-        "time": "17:44:13",
-        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Litmatch chat」…"
-      },
-      {
-        "time": "17:44:13",
-        "text": "🔍 正在去 TikTok 搜「Litmatch chat」（防封静默窗口）"
-      },
-      {
-        "time": "17:44:13",
-        "text": "⚠️ 在 TikTok 搜「Litmatch 聊天」没抓到东西，正在换新IP改搜「Litmatch chat」…"
-      },
-      {
-        "time": "17:44:09",
-        "text": "🌐 TikTok 正在通过公开检索通道补充搜「Litmatch 聊天」…"
-      },
-      {
-        "time": "17:44:09",
-        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 0 条内容（含视频/图文/文字）"
-      },
-      {
-        "time": "17:44:00",
-        "text": "⏳ 正在后台标签页拟人停顿 4 秒，等页面帖子和封面加载完…"
-      },
-      {
-        "time": "17:44:00",
-        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Litmatch 聊天」…"
-      },
-      {
-        "time": "17:43:59",
-        "text": "🔍 正在去 TikTok 搜「Litmatch 聊天」（防封静默窗口）"
-      },
-      {
-        "time": "17:43:49",
-        "text": "⚠️ 在 TikTok 搜「Litmatch voice」没抓到东西，正在换新IP改搜「Litmatch 語音 恋爱」…"
-      },
-      {
-        "time": "17:43:43",
-        "text": "🌐 TikTok 正在通过公开检索通道补充搜「Litmatch voice」…"
-      },
-      {
-        "time": "17:43:43",
-        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 0 条内容（含视频/图文/文字）"
-      },
-      {
-        "time": "17:43:33",
-        "text": "⏳ 正在后台标签页拟人停顿 5 秒，等页面帖子和封面加载完…"
-      },
-      {
-        "time": "17:43:32",
-        "text": "🛡️ 正在通过【🎯抓取爆款软广模版池】后台静默标签页打开 TIKTOK 搜「Litmatch voice」…"
-      },
-      {
-        "time": "17:43:32",
-        "text": "🔍 正在去 TikTok 搜「Litmatch voice」（防封静默窗口）"
-      },
-      {
-        "time": "17:43:32",
-        "text": "⚠️ 在 TikTok 搜「Litmatch 聊天」没抓到东西，正在换新IP改搜「Litmatch voice」…"
-      },
-      {
-        "time": "17:43:29",
-        "text": "🌐 TikTok 正在通过公开检索通道补充搜「Litmatch 聊天」…"
-      },
-      {
-        "time": "17:43:29",
-        "text": "📸 从【🎯抓取爆款软广模版池】后台成功拿到 0 条内容（含视频/图文/文字）"
-      },
-      {
-        "time": "17:43:18",
-        "text": "⏳ 正在后台标签页拟人停顿 5 秒，等页面帖子和封面加载完…"
-      }
-    ]
+    "fetchedCount": 0,
+    "qualifiedCount": 0,
+    "filteredCount": 0,
+    "feishuSyncedCount": 0,
+    "recentFoundSamples": [],
+    "liveLogs": []
   },
   "dashboard": {
     "periods": {
@@ -8142,6 +7949,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_my7ktslz_1b913d",
+      "time": "2026-12-28T17:54:15.193Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_my7ilndm_53d057",
       "time": "2026-12-28T16:51:55.930Z",
       "operator": "新媒体运营团队",
@@ -8329,16 +8146,6 @@
       "action": "批量写入飞书表格",
       "status": "success",
       "detail": "成功同步 1 条合格样本至飞书总表及分表",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my6yrqt7_79f1da",
-      "time": "2026-12-28T07:36:48.005Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
       "errorReason": ""
     }
   ]
