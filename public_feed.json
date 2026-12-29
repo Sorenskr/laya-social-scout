@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T02:03:18.134Z",
+  "updatedAt": "2026-12-29T07:23:40.386Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://corrected-mins-hong-newark.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-29T02:03:18.100Z",
+  "remoteTunnelUrl": "https://duration-vat-fridge-grace.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-29T07:23:40.314Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -7949,6 +7949,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_my82aw0w_2e3afc",
+      "time": "2026-12-29T02:03:26.240Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_my7ktslz_1b913d",
       "time": "2026-12-28T17:54:15.193Z",
       "operator": "新媒体运营团队",
@@ -8137,16 +8147,6 @@
       "status": "warning",
       "detail": "样本「兔子🐇新手coser 目標一千粉💦 cn 兔」视觉接口报错，已切换本地0费用智能审片",
       "errorReason": "代理TLS请求超时"
-    },
-    {
-      "id": "log_my72xtz4_51f3e3",
-      "time": "2026-12-28T09:33:30.496Z",
-      "operator": "边抓边实时同步飞书",
-      "module": "飞书同步",
-      "action": "批量写入飞书表格",
-      "status": "success",
-      "detail": "成功同步 1 条合格样本至飞书总表及分表",
-      "errorReason": ""
     }
   ]
 }
