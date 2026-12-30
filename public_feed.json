@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T03:55:12.215Z",
+  "updatedAt": "2026-12-30T03:58:08.885Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://donate-generally-icq-equation.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-30T03:55:12.188Z",
+  "remoteTunnelUrl": "https://horizon-horse-attractive-consult.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-30T03:58:08.865Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -8014,6 +8014,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_my9lqoi6_877c08",
+      "time": "2026-12-30T03:55:21.873Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_my9jiip0_cad73d",
       "time": "2026-12-30T02:53:01.860Z",
       "operator": "新媒体运营团队",
@@ -8202,16 +8212,6 @@
       "status": "warning",
       "detail": "样本「来个人陪我说说话#华人在美国 慧慧12-12」视觉接口报错，已切换本地0费用智能审片",
       "errorReason": "代理TLS请求超时"
-    },
-    {
-      "id": "log_my8dr08c_cf4906",
-      "time": "2026-12-29T07:23:53.970Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
     }
   ]
 }
