@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:06:27.862Z",
+  "updatedAt": "2026-12-30T12:07:23.660Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://screensavers-dans-amenities-specify.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-30T12:06:27.809Z",
+  "remoteTunnelUpdatedAt": "2026-12-30T12:07:23.641Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
