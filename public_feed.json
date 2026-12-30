@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T04:02:38.473Z",
+  "updatedAt": "2026-12-30T04:04:52.981Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://suspected-ripe-editorials-founder.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-30T04:02:38.452Z",
+  "remoteTunnelUrl": "https://jesus-ver-see-cotton.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-30T04:04:52.952Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -8014,6 +8014,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_my9m08rj_24b621",
+      "time": "2026-12-30T04:02:48.031Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_my9lxbwo_634965",
       "time": "2026-12-30T04:00:32.136Z",
       "operator": "新媒体运营团队",
@@ -8201,16 +8211,6 @@
       "action": "执行单日自动分表归档",
       "status": "success",
       "detail": "归档子表「日归档_2026-12-28」，归档样本数 7 条（本地归档快照已完成）",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my8pqr96_29f115",
-      "time": "2026-12-29T12:59:37.722Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
       "errorReason": ""
     }
   ]
