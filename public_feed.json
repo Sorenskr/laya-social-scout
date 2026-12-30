@@ -1,18 +1,14 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:12:38.721Z",
+  "updatedAt": "2026-12-30T12:14:09.348Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://screensavers-dans-amenities-specify.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-30T12:12:38.702Z",
+  "remoteTunnelUpdatedAt": "2026-12-30T12:14:08.604Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
-    "fetchedCount": 0,
-    "qualifiedCount": 0,
-    "filteredCount": 0,
-    "feishuSyncedCount": 0,
-    "recentFoundSamples": [],
+    "currentStep": "空闲待命",
     "liveLogs": []
   },
   "dashboard": {
