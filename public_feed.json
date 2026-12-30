@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T02:22:11.019Z",
+  "updatedAt": "2026-12-30T02:25:07.239Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://markets-cyber-wiley-tables.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-30T02:22:11.001Z",
+  "remoteTunnelUrl": "https://pop-larry-top-conclude.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-30T02:25:07.208Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
@@ -8014,6 +8014,16 @@
   },
   "recentLogs": [
     {
+      "id": "log_my9if17x_43b2d6",
+      "time": "2026-12-30T02:22:19.629Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_my9ibj75_50c638",
       "time": "2026-12-30T02:19:36.305Z",
       "operator": "新媒体运营团队",
@@ -8201,16 +8211,6 @@
       "action": "一键同步网页与最新视频封面到 GitHub",
       "status": "success",
       "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my73ct85_4d10a9",
-      "time": "2026-12-28T09:45:09.365Z",
-      "operator": "边抓边实时同步飞书",
-      "module": "飞书同步",
-      "action": "批量写入飞书表格",
-      "status": "success",
-      "detail": "成功同步 1 条合格样本至飞书总表及分表",
       "errorReason": ""
     }
   ]
