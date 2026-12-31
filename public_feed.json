@@ -1,14 +1,18 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:14:09.348Z",
+  "updatedAt": "2026-12-31T02:26:02.147Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
-  "remoteTunnelUrl": "https://screensavers-dans-amenities-specify.trycloudflare.com",
-  "remoteTunnelUpdatedAt": "2026-12-30T12:14:08.604Z",
+  "remoteTunnelUrl": "https://creatures-later-envelope-abraham.trycloudflare.com",
+  "remoteTunnelUpdatedAt": "2026-12-31T02:26:02.110Z",
   "remotePinRequired": true,
   "crawlJob": {
     "running": false,
-    "currentStep": "空闲待命",
+    "fetchedCount": 0,
+    "qualifiedCount": 0,
+    "filteredCount": 0,
+    "feishuSyncedCount": 0,
+    "recentFoundSamples": [],
     "liveLogs": []
   },
   "dashboard": {
@@ -8010,6 +8014,26 @@
   },
   "recentLogs": [
     {
+      "id": "log_myabmpcz_6c24f5",
+      "time": "2026-12-30T16:00:06.378Z",
+      "operator": "每日0点自动归档",
+      "module": "飞书归档",
+      "action": "执行单日自动分表归档",
+      "status": "success",
+      "detail": "归档子表「日归档_2026-12-29」，归档样本数 0 条（本地归档快照已完成）",
+      "errorReason": ""
+    },
+    {
+      "id": "log_mya3kral_daba60",
+      "time": "2026-12-30T12:14:38.638Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_my9y4ss9_40feb8",
       "time": "2026-12-30T09:42:15.993Z",
       "operator": "定时任务 (17:30)",
@@ -8182,26 +8206,6 @@
     {
       "id": "log_my9mfpbr_406ab3",
       "time": "2026-12-30T04:14:49.335Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my9mcszs_d83682",
-      "time": "2026-12-30T04:12:34.120Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my9m9wmh_b37f63",
-      "time": "2026-12-30T04:10:18.857Z",
       "operator": "新媒体运营团队",
       "module": "GitHub同步",
       "action": "一键同步网页与最新视频封面到 GitHub",
