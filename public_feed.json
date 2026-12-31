@@ -1,19 +1,163 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T07:24:13.917Z",
+  "updatedAt": "2026-12-31T09:42:16.542Z",
   "hostComputer": "LAPTOP-64OLL33R",
   "brandName": "Laya",
   "remoteTunnelUrl": "https://headed-broker-academic-terry.trycloudflare.com",
   "remoteTunnelUpdatedAt": "2026-12-31T07:24:13.876Z",
   "remotePinRequired": true,
   "crawlJob": {
+    "id": "job_mybd5do8_23efcf",
     "running": false,
+    "startedAt": "2026-12-31T09:30:23.486Z",
+    "finishedAt": "2026-12-31T09:42:16.448Z",
+    "mode": "fingerprint",
+    "browserChannelLabel": "🛡️ 指纹/防封浏览器通道",
+    "platforms": [
+      "instagram",
+      "facebook",
+      "x",
+      "threads",
+      "tiktok"
+    ],
+    "dateFrom": "",
+    "dateTo": "",
+    "dateRangeLabel": "不限发布日期",
+    "targetMax": 40,
+    "progressPct": 100,
+    "totalFetched": 0,
     "fetchedCount": 0,
+    "qualifiedAdded": 0,
     "qualifiedCount": 0,
+    "filteredTrash": 0,
     "filteredCount": 0,
     "feishuSyncedCount": 0,
+    "duplicatesMerged": 0,
+    "rateLimitRetries": 120,
     "recentFoundSamples": [],
-    "liveLogs": []
+    "currentStep": "本次抓取完成！留下 0 条好视频，踢掉 0 条废片",
+    "liveLogs": [
+      {
+        "time": "17:42:16",
+        "text": "🎉 抓取收工：共看 0 条，留下好视频 0 条，踢掉废片 0 条"
+      },
+      {
+        "time": "17:42:13",
+        "text": "🛡️ TikTok「Omi 配對」被限流，已换新IP改搜「Omi 配對」重试"
+      },
+      {
+        "time": "17:42:13",
+        "text": "🔍 正在去 TikTok 搜「Omi 配對」（防封静默窗口）"
+      },
+      {
+        "time": "17:42:10",
+        "text": "🛡️ TikTok「Omi 交友」被限流，已换新IP改搜「Omi 配對」重试"
+      },
+      {
+        "time": "17:42:10",
+        "text": "🔍 正在去 TikTok 搜「Omi 交友」（防封静默窗口）"
+      },
+      {
+        "time": "17:42:07",
+        "text": "🛡️ TikTok「Omi 奇葩」被限流，已换新IP改搜「Omi 交友」重试"
+      },
+      {
+        "time": "17:42:07",
+        "text": "🔍 正在去 TikTok 搜「Omi 奇葩」（防封静默窗口）"
+      },
+      {
+        "time": "17:41:54",
+        "text": "🛡️ TikTok「Omi 網友」被限流，已换新IP改搜「Omi 網友」重试"
+      },
+      {
+        "time": "17:41:54",
+        "text": "🔍 正在去 TikTok 搜「Omi 網友」（防封静默窗口）"
+      },
+      {
+        "time": "17:41:51",
+        "text": "🛡️ TikTok「Omi 奇葩」被限流，已换新IP改搜「Omi 網友」重试"
+      },
+      {
+        "time": "17:41:51",
+        "text": "🔍 正在去 TikTok 搜「Omi 奇葩」（防封静默窗口）"
+      },
+      {
+        "time": "17:41:48",
+        "text": "🛡️ TikTok「Omi 聊天紀錄」被限流，已换新IP改搜「Omi 奇葩」重试"
+      },
+      {
+        "time": "17:41:48",
+        "text": "🔍 正在去 TikTok 搜「Omi 聊天紀錄」（防封静默窗口）"
+      },
+      {
+        "time": "17:41:35",
+        "text": "🛡️ TikTok「Litmatch 交友」被限流，已换新IP改搜「Litmatch 交友」重试"
+      },
+      {
+        "time": "17:41:35",
+        "text": "🔍 正在去 TikTok 搜「Litmatch 交友」（防封静默窗口）"
+      },
+      {
+        "time": "17:41:32",
+        "text": "🛡️ TikTok「Litmatch chat」被限流，已换新IP改搜「Litmatch 交友」重试"
+      },
+      {
+        "time": "17:41:32",
+        "text": "🔍 正在去 TikTok 搜「Litmatch chat」（防封静默窗口）"
+      },
+      {
+        "time": "17:41:29",
+        "text": "🛡️ TikTok「Litmatch 聊天」被限流，已换新IP改搜「Litmatch chat」重试"
+      },
+      {
+        "time": "17:41:29",
+        "text": "🔍 正在去 TikTok 搜「Litmatch 聊天」（防封静默窗口）"
+      },
+      {
+        "time": "17:41:16",
+        "text": "🛡️ TikTok「Litmatch voice」被限流，已换新IP改搜「Litmatch voice」重试"
+      },
+      {
+        "time": "17:41:16",
+        "text": "🔍 正在去 TikTok 搜「Litmatch voice」（防封静默窗口）"
+      },
+      {
+        "time": "17:41:13",
+        "text": "🛡️ TikTok「Litmatch 聊天」被限流，已换新IP改搜「Litmatch voice」重试"
+      },
+      {
+        "time": "17:41:13",
+        "text": "🔍 正在去 TikTok 搜「Litmatch 聊天」（防封静默窗口）"
+      },
+      {
+        "time": "17:41:10",
+        "text": "🛡️ TikTok「Litmatch 語音」被限流，已换新IP改搜「Litmatch 聊天」重试"
+      },
+      {
+        "time": "17:41:10",
+        "text": "🔍 正在去 TikTok 搜「Litmatch 語音」（防封静默窗口）"
+      },
+      {
+        "time": "17:40:57",
+        "text": "🛡️ TikTok「Goodnight 語音房」被限流，已换新IP改搜「Goodnight 語音房」重试"
+      },
+      {
+        "time": "17:40:57",
+        "text": "🔍 正在去 TikTok 搜「Goodnight 語音房」（防封静默窗口）"
+      },
+      {
+        "time": "17:40:54",
+        "text": "🛡️ TikTok「Goodnight聊天」被限流，已换新IP改搜「Goodnight 語音房」重试"
+      },
+      {
+        "time": "17:40:54",
+        "text": "🔍 正在去 TikTok 搜「Goodnight聊天」（防封静默窗口）"
+      },
+      {
+        "time": "17:40:51",
+        "text": "🛡️ TikTok「Goodnight 語音」被限流，已换新IP改搜「Goodnight聊天」重试"
+      }
+    ]
   },
   "dashboard": {
     "periods": {
@@ -8014,6 +8158,26 @@
   },
   "recentLogs": [
     {
+      "id": "log_mybdknsx_a74f6e",
+      "time": "2026-12-31T09:42:16.449Z",
+      "operator": "定时任务 (17:30)",
+      "module": "采集引擎",
+      "action": "执行社媒采集任务 (防封浏览器静默抓)",
+      "status": "warning",
+      "detail": "日期范围=不限发布日期，共抓取 0 条：合格入库 0 条，一票否决过滤废片 0 条，跨平台搬运合并 0 条，限流换IP重试 120 次",
+      "errorReason": ""
+    },
+    {
+      "id": "log_myb8nan1_4da4c1",
+      "time": "2026-12-31T07:24:21.283Z",
+      "operator": "新媒体运营团队",
+      "module": "GitHub同步",
+      "action": "一键同步网页与最新视频封面到 GitHub",
+      "status": "success",
+      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
+      "errorReason": ""
+    },
+    {
       "id": "log_myaxzvb3_3d9597",
       "time": "2026-12-31T02:26:12.159Z",
       "operator": "新媒体运营团队",
@@ -8186,26 +8350,6 @@
     {
       "id": "log_my9mpc6l_2a5456",
       "time": "2026-12-30T04:22:18.861Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my9mmge0_2e9880",
-      "time": "2026-12-30T04:20:04.344Z",
-      "operator": "新媒体运营团队",
-      "module": "GitHub同步",
-      "action": "一键同步网页与最新视频封面到 GitHub",
-      "status": "success",
-      "detail": "同步成功！任何电脑可打开：https://sorenskr.github.io/laya-social-scout/",
-      "errorReason": ""
-    },
-    {
-      "id": "log_my9mim0e_1a28c0",
-      "time": "2026-12-30T04:17:05.006Z",
       "operator": "新媒体运营团队",
       "module": "GitHub同步",
       "action": "一键同步网页与最新视频封面到 GitHub",
